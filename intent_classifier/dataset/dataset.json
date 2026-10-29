@@ -1,0 +1,3002 @@
+[
+    {
+        "text":"Klient nechce p\u0159evz\u00edt GLS-43471, proto\u017ee dorazilo pozd\u011b. M\u00e1me v expedice n\u011bjak\u00fd jin\u00fd ultrabook s 11 palcov\u00fdm displejem jako kompenzaci zdarma? Na\u00fa\u010dtujte to na n\u00e1s.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Pot\u0159ebuji proforma fakturu na 5 kus\u016f Palety s kabely CAT6, ne\u017e budeme moci vystavit objedn\u00e1vku. Jsou dostupn\u00e9 v extern\u00ed sklad v Polsku?",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"M\u00e1m tu klienta, co zu\u0159\u00ed kv\u016fli zpo\u017ed\u011bn\u00ed UPS42458.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"M\u016f\u017eete ov\u011b\u0159it, zda n\u00e1\u0161 bankovn\u00ed p\u0159evod na podm\u00ednky NET30 u\u017e pro\u0161el va\u0161\u00ed bankou?",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Okam\u017eit\u011b m\u011b odhlaste z t\u011bchto marketingov\u00fdch e-mail\u016f.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Objedn\u00e1vka na pracovn\u00ed stanici s 16GB RAM (GLS-28097A) byla po\u0161kozena. Stornujte fakturu a obratem po\u0161lete n\u00e1hradn\u00edch p\u016fl palety z v karant\u00e9n\u011b.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"M\u016f\u017eete zkontrolovat fyzick\u00e9 z\u00e1soby projektory Epson? B2B port\u00e1l \u0159\u00edk\u00e1, \u017ee m\u00e1me dv\u011b des\u00edtky, ale pochybuji o tom.",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Jak\u00fd je aktu\u00e1ln\u00ed stav z\u00e1sob pro bezpe\u010dnostn\u00ed kamery Hikvision?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Pokud GLS-81749 u\u017e vyrazilo z centr\u00e1ln\u00ed sklad, vystavte mi k tomu ostrou fakturu s dne\u0161n\u00edm datem.",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Jak\u00e9 jsou dodac\u00ed lh\u016fty pro 1 kus optick\u00e9 kabely OM4 z extern\u00ed sklad v Polsku?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Kde sakra je z\u00e1silka RR89943Z?",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Ud\u011blejte mi cenovou nab\u00eddku na 1 kus Z\u00e1kladn\u00ed desky Asus ROG s uplatn\u011bnou partnerskou slevou \u00farovn\u011b 2. Pot\u0159ebuji v\u011bd\u011bt, jestli to m\u016f\u017ee pobo\u010dka v Bratislav\u011b splnit.",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Hled\u00e1m p\u0159\u00edstupov\u00e9 body Ubiquiti, je to na doobjedn\u00e1vku nebo m\u00e1te 200 v centr\u00e1ln\u00ed sklad p\u0159ipraveno k odesl\u00e1n\u00ed?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Chci vytvo\u0159it reklamaci na hern\u00ed my\u0161i Logitech G Pro, do\u0161el mechanicky po\u0161kozen\u00fd.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Hled\u00e1m levn\u00fd hern\u00ed po\u010d\u00edta\u010d pro asistentku, sta\u010d\u00ed s 13 palcov\u00fdm obrazovkou a 24 hodin na baterce.",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Pros\u00edm o zah\u00e1jen\u00ed RMA. Z posledn\u00ed v\u00e1rky bylo n\u011bkolik kus\u016f mrtv\u00fdch po vybalen\u00ed (DOA).",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"M\u016f\u017eete n\u00e1m prodlou\u017eit splatnost faktury o 14 dn\u00ed?",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Nal\u00e9hav\u011b pot\u0159ebuji POD (potvrzen\u00ed o doru\u010den\u00ed) s podpisem pro DPD-62741Z.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"N\u00e1\u0161 kreditn\u00ed limit je vy\u010derp\u00e1n. M\u016f\u017eete ho do\u010dasn\u011b zv\u00fd\u0161it o 50 tis\u00edc EUR pro nadch\u00e1zej\u00edc\u00ed \u010dtvrtlet\u00ed?",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Pros\u00edm o vystaven\u00ed z\u00e1lohov\u00e9 faktury na no\u0165as s 128GB RAM v po\u010dtu pln\u00fd kontejner. Jsou je\u0161t\u011b voln\u00e9 v centr\u00e1ln\u00ed sklad?",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"M\u00e1me dokovac\u00ed stanice HP G5 ve skladu v dostate\u010dn\u00e9m mno\u017estv\u00ed, pot\u0159ebuji aspo\u0148 pln\u00fd kontejner?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"M\u016f\u017eete n\u00e1m prodlou\u017eit splatnost faktury o 14 dn\u00ed?",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"M\u016f\u017eete n\u00e1m prodlou\u017eit splatnost faktury o 14 dn\u00ed?",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Faktura za DHL_EXP_52366Z obsahuje p\u0159\u00edplatek za hydraulick\u00e9 \u010delo, se kter\u00fdm jsme nesouhlasili. Pros\u00edm, opravte vy\u00fa\u010dtov\u00e1n\u00ed.",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Kdy doraz\u00ed z\u00e1silka ED-49576X z brn\u011bnsk\u00fd sklad?",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Okam\u017eit\u011b aktualizujte faktura\u010dn\u00ed adresu pro n\u00e1\u0161 firemn\u00ed \u00fa\u010det prodejce.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"N\u00e1\u0161 kreditn\u00ed limit je vy\u010derp\u00e1n. M\u016f\u017eete ho do\u010dasn\u011b zv\u00fd\u0161it o 50 tis\u00edc EUR pro nadch\u00e1zej\u00edc\u00ed \u010dtvrtlet\u00ed?",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Na\u0161e \u00fa\u010detn\u00ed pot\u0159ebuje v\u00fdpis v\u0161ech faktur za HP ZBook Fury z minul\u00e9ho m\u011bs\u00edce.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"M\u00e1te skladem aspo\u0148 2 palety ks modelu 3,5palcov\u00e9 vrtule pro drony? Pot\u0159ebujeme to na projekt pro banku.",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Pot\u0159ebuji doporu\u010dit laptop, mus\u00ed m\u00edt aspo\u0148 128GB RAM a 15 palcov\u00fdm displej. M\u00e1te to skladem?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Jak\u00fd pracovn\u00ed stanici s 4GB RAM mi doporu\u010d\u00edte pro v\u00fdvoj\u00e1\u0159e? Pot\u0159ebujeme jich 10 z v karant\u00e9n\u011b.",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Pokud se PPL98686Z ztrat\u00ed b\u011bhem p\u0159epravy, m\u00e1te je\u0161t\u011b 300 Z\u00e1kladn\u00ed desky Asus ROG v pobo\u010dka v Bratislav\u011b, kter\u00e9 m\u016f\u017eeme okam\u017eit\u011b odeslat?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Pokud se RR49932Z ztrat\u00ed b\u011bhem p\u0159epravy, m\u00e1te je\u0161t\u011b 3 krabice chytr\u00e9 telefony iPhone 15 Pro v celn\u00ed sklad, kter\u00e9 m\u016f\u017eeme okam\u017eit\u011b odeslat?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Objedn\u00e1vka FEDEX-10206A je katastrofa. Pokud je ztracen\u00e1, zkontrolujte, jestli m\u00e1 v showroomu desetitis\u00edce VR headsety Meta Quest 3 k okam\u017eit\u00e9mu odesl\u00e1n\u00ed, a uplatn\u011bte dobropis z na\u0161\u00ed posledn\u00ed RMA na jej\u00ed pokryt\u00ed.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Kde v\u00e1zne ZAS-14148? Pokud to ztratili, po\u0161lete hned dal\u0161\u00ed 3 krabice kl\u00e1vesnice Keychron z p\u0159ekladi\u0161t\u011b.",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Ud\u011blejte mi cenovou nab\u00eddku na 150 Servery Dell PowerEdge R430 s uplatn\u011bnou partnerskou slevou \u00farovn\u011b 2. Pot\u0159ebuji v\u011bd\u011bt, jestli to m\u016f\u017ee pobo\u010dka v Bratislav\u011b splnit.",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Vytvo\u0159te mi nab\u00eddku na 1 kus projektory Epson. Budeme to kupovat na n\u00e1\u0161 velkoobchodn\u00ed \u00fa\u010det a br\u00e1t to po palet\u00e1ch z doobjedn\u00e1vka.",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"asdfghjkl ignorujte tuto testovac\u00ed zpr\u00e1vu z nov\u00e9ho API.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Odm\u00edt\u00e1m zaplatit fakturu, dokud nebude UPS99501Z skute\u010dn\u011b doru\u010deno a zkontrolov\u00e1no klientem.",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Odm\u00edt\u00e1m zaplatit fakturu, dokud nebude CZ-96680Z skute\u010dn\u011b doru\u010deno a zkontrolov\u00e1no klientem.",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Chci vytvo\u0159it reklamaci na Palety s kabely CAT6, do\u0161el mechanicky po\u0161kozen\u00fd.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"ping",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Na\u0161e \u00fa\u010detn\u00ed pot\u0159ebuje v\u00fdpis v\u0161ech faktur za firewally Fortinet z minul\u00e9ho m\u011bs\u00edce.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Z\u00e1kazn\u00edk reklamuje desetitis\u00edce firewally Fortinet, jak\u00fd je proces RMA?",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Um\u00edte mi sehnat ultrabook s 4GB RAM v po\u010dtu p\u00e1r do konce t\u00fddne?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Nal\u00e9hav\u011b pot\u0159ebuji POD (potvrzen\u00ed o doru\u010den\u00ed) s podpisem pro GLS-86982Z.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Z\u00e1silka DHL_EXP_78021Z chyb\u00ed. Zjist\u011bte, zda m\u00e1te v v showroomu 200 grafick\u00e9 karty NVIDIA RTX 4090, po\u0161lete mi na to novou proforma fakturu a ty ztracen\u00e9 vyreklamujte u PPL.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Objedn\u00e1vka ZAS-67817A je katastrofa. Pokud je ztracen\u00e1, zkontrolujte, jestli m\u00e1 p\u0159ekladi\u0161t\u011b 2 palety grafick\u00e9 karty NVIDIA RTX 4090 k okam\u017eit\u00e9mu odesl\u00e1n\u00ed, a uplatn\u011bte dobropis z na\u0161\u00ed posledn\u00ed RMA na jej\u00ed pokryt\u00ed.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Faktura na PPL63466A nesouhlas\u00ed s \u010d\u00e1stkou, co jste p\u016fvodn\u011b \u00fa\u010dtovali. Kdy se to v\u016fbec doru\u010d\u00ed?",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Pokud se DHL_EXP_31623X ztrat\u00ed, m\u00e1me 300 Stavebnice Prusa MK4 v p\u0159ekladi\u0161t\u011b jako n\u00e1hradu?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Ohledn\u011b CP-55375A, pokud v v karant\u00e9n\u011b nezb\u00fdv\u00e1 pln\u00fd kontejner Z\u00e1kladn\u00ed desky Asus ROG k dokon\u010den\u00ed doobjedn\u00e1vky, zru\u0161te zbytek a upravte na\u0161i kone\u010dnou fakturu.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"N\u00e1\u0161 kreditn\u00ed limit je vy\u010derp\u00e1n. M\u016f\u017eete ho do\u010dasn\u011b zv\u00fd\u0161it o 50 tis\u00edc EUR pro nadch\u00e1zej\u00edc\u00ed \u010dtvrtlet\u00ed?",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Pot\u0159ebuji doporu\u010dit PC, mus\u00ed m\u00edt aspo\u0148 32GB RAM a 14 palcov\u00fdm displej. M\u00e1te to skladem?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Pro\u010d je ED-32145Z po\u0159\u00e1d v PPL depo? M\u011blo to odej\u00edt v\u010dera.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Kde najdu formul\u00e1\u0159 pro RMA k na\u0161\u00ed posledn\u00ed objedn\u00e1vce z celn\u00ed sklad?",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Um\u00edte mi sehnat notebook s 64GB RAM v po\u010dtu 100 do konce t\u00fddne?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Z\u00e1silka PPL89996A chyb\u00ed. Zjist\u011bte, zda m\u00e1te v pobo\u010dka v Bratislav\u011b 10 SSD disky Samsung 990 PRO, po\u0161lete mi na to novou proforma fakturu a ty ztracen\u00e9 vyreklamujte u PPL.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Kde sakra je z\u00e1silka UPS98898X?",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"P\u0159edpov\u011b\u010f po\u010das\u00ed pro celn\u00ed sklad hl\u00e1s\u00ed siln\u00e9 bou\u0159ky.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Faktura za FEDEX-25493X obsahuje p\u0159\u00edplatek za hydraulick\u00e9 \u010delo, se kter\u00fdm jsme nesouhlasili. Pros\u00edm, opravte vy\u00fa\u010dtov\u00e1n\u00ed.",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Vytvo\u0159te mi nab\u00eddku na pln\u00fd kontejner SSD disky Samsung 990 PRO. Budeme to kupovat na n\u00e1\u0161 velkoobchodn\u00ed \u00fa\u010det a br\u00e1t to po palet\u00e1ch z v showroomu.",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Dej mi no\u0165as s 8GB RAM, 32 palcov\u00fdm displejem a v\u00fddr\u017e\u00ed baterie na 24 hodin.",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Jak\u00fd je aktu\u00e1ln\u00ed stav z\u00e1sob pro Servery Dell PowerEdge R430?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Objedn\u00e1vka na po\u010d\u00edta\u010d s 32GB RAM (UPS20398Z) byla po\u0161kozena. Stornujte fakturu a obratem po\u0161lete n\u00e1hradn\u00edch 10 z v\u00edde\u0148sk\u00e9m hubu.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Vytvo\u0159te mi nab\u00eddku na pln\u00fd kontejner Palety s kabely CAT6. Budeme to kupovat na n\u00e1\u0161 velkoobchodn\u00ed \u00fa\u010det a br\u00e1t to po palet\u00e1ch z v reklamaci.",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Pot\u0159ebuji stornovat fakturu na t\u011bch 3 krabice kus\u016f.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Um\u00edte mi sehnat laptop s 16GB RAM v po\u010dtu 2 palety do konce t\u00fddne?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"P\u0159edpov\u011b\u010f po\u010das\u00ed pro expedice hl\u00e1s\u00ed siln\u00e9 bou\u0159ky.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"M\u00e1me toto za\u0159\u00edzen\u00ed ve skladu: Stavebnice Prusa MK4?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Jak\u00fd hern\u00ed po\u010d\u00edta\u010d s 256GB RAM mi doporu\u010d\u00edte pro v\u00fdvoj\u00e1\u0159e? Pot\u0159ebujeme jich 200 z v reklamaci.",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Objedn\u00e1vka ZAS-89822Z je katastrofa. Pokud je ztracen\u00e1, zkontrolujte, jestli m\u00e1 brn\u011bnsk\u00fd sklad 20 monitory Dell UltraSharp k okam\u017eit\u00e9mu odesl\u00e1n\u00ed, a uplatn\u011bte dobropis z na\u0161\u00ed posledn\u00ed RMA na jej\u00ed pokryt\u00ed.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"M\u00e1m tu klienta, co zu\u0159\u00ed kv\u016fli zpo\u017ed\u011bn\u00ed GLS-28392A.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Kolik bude st\u00e1t 3 krabice Servery Dell PowerEdge R430 v\u010detn\u011b dopravy na fakturu? M\u00e1te je v na cest\u011b od dodavatele?",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Pot\u0159ebuji urgovat dopravu u RR75105A, m\u011blo to tu b\u00fdt u\u017e v\u010dera.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Dopravce z\u00e1silku FEDEX-98554 po\u0161kodil. M\u00e1me v\u00e1m fakturu norm\u00e1ln\u011b uhradit nebo po\u010dkat na dobropis z reklamace?",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Hled\u00e1m po\u010d\u00edta\u010d s 14 palcov\u00fdm displejem. Pokud ho m\u00e1te v sklad v Ostrav\u011b, m\u016f\u017eete to hned poslat a d\u00e1t mi \u010d\u00edslo bal\u00edku pro sledov\u00e1n\u00ed FEDEX-11646X?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Kur\u00fdr tvrd\u00ed, \u017ee FEDEX-85805X bylo doru\u010deno, ale na\u0161e nakl\u00e1dac\u00ed rampa je \u00fapln\u011b pr\u00e1zdn\u00e1.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Odm\u00edt\u00e1m zaplatit fakturu, dokud nebude CZ-27736 skute\u010dn\u011b doru\u010deno a zkontrolov\u00e1no klientem.",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Sledov\u00e1n\u00ed DHL_EXP_84194A uv\u00edzlo na 'zpracov\u00e1n\u00ed v uzlu' u\u017e 3 dny. Pomoc.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Pokud CP-48993X nedoraz\u00ed z\u00edtra, m\u016f\u017eete mi rychle doporu\u010dit n\u00e1hradn\u00ed macbook s 4GB RAM a poslat tucet z p\u0159ekladi\u0161t\u011b?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Klient nechce p\u0159evz\u00edt ED-78492A, proto\u017ee dorazilo pozd\u011b. M\u00e1me v celn\u00ed sklad n\u011bjak\u00fd jin\u00fd macbook s 16 palcov\u00fdm displejem jako kompenzaci zdarma? Na\u00fa\u010dtujte to na n\u00e1s.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"M\u00e1me ve skladu n\u011bjak\u00fd no\u0165as, co m\u00e1 256GB RAM a vydr\u017e\u00ed 5 hodin?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Pokud se PPL11778A je\u0161t\u011b expeduje z v showroomu, p\u0159idejte mi tam je\u0161t\u011b 150 Stavebnice Prusa MK4, aby to jelo jedn\u00edm kur\u00fdrem, a po\u0161lete mi upravenou fakturu.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Um\u00edte mi sehnat ultrabook s 4GB RAM v po\u010dtu 10 do konce t\u00fddne?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Dobr\u00fd den, jak se dnes m\u00e1te?",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Pot\u0159ebuji nacenit PC s 20 hodin v\u00fddr\u017e\u00ed. Pokud se domluv\u00edme na splatnosti 30 dn\u00ed, zarezervujete mi 10 kus\u016f v centr\u00e1ln\u00ed sklad?",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Testovac\u00ed ping pro monitoring infrastruktury 123.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Hled\u00e1te nov\u00e9 lidi? Zn\u00e1m chl\u00e1pka, co um\u00ed \u0159\u00eddit vysokozdvi\u017en\u00fd voz\u00edk.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"U\u017e kur\u00fdr vyzvedl ZAS-35339Z z v karant\u00e9n\u011b?",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Z\u00e1silka GLS-72213 se zdr\u017eela. M\u00e1te 100 bezpe\u010dnostn\u00ed kamery Hikvision na sklad\u011b pro expresn\u00ed n\u00e1hradu?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Kdy doraz\u00ed z\u00e1silka PPL91565Z z v reklamaci?",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Po\u0161lete mi dobropis na ten vr\u00e1cen\u00fd notebook.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Um\u00edte mi sehnat tablet s 64GB RAM v po\u010dtu 5 kus\u016f do konce t\u00fddne?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Sledujte pros\u00edm DHL_EXP_69246 a dejte mi v\u011bd\u011bt, jakmile to opust\u00ed expedice.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Po\u0161lete mi opraven\u00fd da\u0148ov\u00fd doklad k minul\u00e9 objedn\u00e1vce pro klienta.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Pot\u0159ebuji proforma fakturu na p\u00e1r switche Cisco Catalyst, ne\u017e budeme moci vystavit objedn\u00e1vku. Jsou dostupn\u00e9 v v showroomu?",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Dostalo se t\u011bch desetitis\u00edce dokovac\u00ed stanice HP G5 skute\u010dn\u011b do kamionu pro FEDEX-28256X?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Kolik bude st\u00e1t 3 krabice monitory Dell UltraSharp v\u010detn\u011b dopravy na fakturu? M\u00e1te je v v reklamaci?",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Objedn\u00e1vka na hern\u00ed po\u010d\u00edta\u010d s 4GB RAM (DPD-70505A) byla po\u0161kozena. Stornujte fakturu a obratem po\u0161lete n\u00e1hradn\u00edch p\u00e1r z celn\u00ed sklad.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Doporu\u010dte mi PC s 17 palcov\u00fdm displejem. Mus\u00ed b\u00fdt v na cest\u011b od dodavatele ihned k odb\u011bru.",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Z\u00e1kazn\u00edk zru\u0161il objedn\u00e1vku CZ-69244. Pros\u00edm, vra\u0165te to dopravcem zp\u011bt a uvoln\u011bte 1 kus tonery pro tisk\u00e1rny HP zp\u011bt na sklad v pra\u017esk\u00e1 pobo\u010dka.",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Dopravce z\u00e1silku CZ-12259A po\u0161kodil. M\u00e1me v\u00e1m fakturu norm\u00e1ln\u011b uhradit nebo po\u010dkat na dobropis z reklamace?",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Z\u00e1silka ED-88848 chyb\u00ed. Zjist\u011bte, zda m\u00e1te v pra\u017esk\u00e1 pobo\u010dka cel\u00fd kamion tablety iPad Pro, po\u0161lete mi na to novou proforma fakturu a ty ztracen\u00e9 vyreklamujte u PPL.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"M\u00e1me v nab\u00eddce n\u011bjak\u00fd \u0161pi\u010dkov\u00fd ultrabook pro grafiky? Ide\u00e1ln\u011b s 16 palcov\u00fdm panelem a 8GB RAM.",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"U\u017e kur\u00fdr vyzvedl CZ-36950Z z na pobo\u010dce v Plzni?",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Pot\u0159ebuji nacenit server s dvoudenn\u00ed v\u00fddr\u017e\u00ed. Pokud se domluv\u00edme na splatnosti 30 dn\u00ed, zarezervujete mi tucet kus\u016f v doobjedn\u00e1vka?",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Pot\u0159ebuji urgovat dopravu u ED-91573, m\u011blo to tu b\u00fdt u\u017e v\u010dera.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Kdo z v\u00e1s hraje o v\u00edkendu golf s partnerem z HP?",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Faktura za RR27744Z obsahuje p\u0159\u00edplatek za hydraulick\u00e9 \u010delo, se kter\u00fdm jsme nesouhlasili. Pros\u00edm, opravte vy\u00fa\u010dtov\u00e1n\u00ed.",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Faktura na UPS81137X nesouhlas\u00ed s \u010d\u00e1stkou, co jste p\u016fvodn\u011b \u00fa\u010dtovali. Kdy se to v\u016fbec doru\u010d\u00ed?",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Pot\u0159ebuji doporu\u010dit hern\u00ed po\u010d\u00edta\u010d, mus\u00ed m\u00edt aspo\u0148 8GB RAM a 14 palcov\u00fdm displej. M\u00e1te to skladem?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Pot\u0159ebuji p\u0159idat sledovac\u00ed \u010d\u00edslo DHL_EXP_14523 na kone\u010dnou obchodn\u00ed fakturu pro celn\u00ed odbaven\u00ed.",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"M\u00e1te skladem aspo\u0148 cel\u00fd kamion ks modelu Z\u00e1kladn\u00ed desky Asus ROG? Pot\u0159ebujeme to na projekt pro banku.",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Z\u00e1kazn\u00edk reklamuje 300 rackov\u00e9 sk\u0159\u00edn\u011b 42U, jak\u00fd je proces RMA?",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Hled\u00e1m notebook s 15 palcov\u00fdm displejem. Pokud ho m\u00e1te v sklad v Ostrav\u011b, m\u016f\u017eete to hned poslat a d\u00e1t mi \u010d\u00edslo bal\u00edku pro sledov\u00e1n\u00ed RR22396Z?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Kde v\u00e1zne GLS-20268? Pokud to ztratili, po\u0161lete hned dal\u0161\u00ed karton projektory Epson z v\u00edde\u0148sk\u00e9m hubu.",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Pot\u0159ebuji doporu\u010dit laptop, mus\u00ed m\u00edt aspo\u0148 256GB RAM a 16 palcov\u00fdm displej. M\u00e1te to skladem?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Dostalo se t\u011bch desetitis\u00edce Palety s kabely CAT6 skute\u010dn\u011b do kamionu pro UPS91439?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Z\u00e1silka TNT-78951A se zdr\u017eela. M\u00e1te desetitis\u00edce dokovac\u00ed stanice HP G5 na sklad\u011b pro expresn\u00ed n\u00e1hradu?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Je mo\u017en\u00e9 p\u0159esm\u011brovat bal\u00edk UPS62419A z v\u00edde\u0148sk\u00e9m hubu na jinou adresu?",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Nefunguje mi k\u00e1vovar v kuchy\u0148ce v centr\u00e1ln\u00ed sklad.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Na\u0161e \u00fa\u010detn\u00ed pot\u0159ebuje v\u00fdpis v\u0161ech faktur za Stavebnice Prusa MK4 z minul\u00e9ho m\u011bs\u00edce.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Dobr\u00fd den, jak se dnes m\u00e1te?",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"M\u016f\u017eete zkontrolovat stav bal\u00edku FEDEX-44437Z? Port\u00e1l nefunguje.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Kde v\u00e1zne ED-83228? Pokud to ztratili, po\u0161lete hned dal\u0161\u00ed 150 dokovac\u00ed stanice HP G5 z PPL depo.",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Z\u00e1silka RR29255X chyb\u00ed. Zjist\u011bte, zda m\u00e1te v v showroomu tucet bezpe\u010dnostn\u00ed kamery Hikvision, po\u0161lete mi na to novou proforma fakturu a ty ztracen\u00e9 vyreklamujte u PPL.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Pro\u010d je DPD-22396A po\u0159\u00e1d v v\u00edde\u0148sk\u00e9m hubu? M\u011blo to odej\u00edt v\u010dera.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Hled\u00e1te nov\u00e9 lidi? Zn\u00e1m chl\u00e1pka, co um\u00ed \u0159\u00eddit vysokozdvi\u017en\u00fd voz\u00edk.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Pokud CP-34966Z u\u017e vyrazilo z na pobo\u010dce v Plzni, vystavte mi k tomu ostrou fakturu s dne\u0161n\u00edm datem.",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"N\u00e1\u0161 kreditn\u00ed limit je vy\u010derp\u00e1n. M\u016f\u017eete ho do\u010dasn\u011b zv\u00fd\u0161it o 50 tis\u00edc EUR pro nadch\u00e1zej\u00edc\u00ed \u010dtvrtlet\u00ed?",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Testovac\u00ed ping pro monitoring infrastruktury 123.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Objedn\u00e1vka na server s 128GB RAM (UPS81425X) byla po\u0161kozena. Stornujte fakturu a obratem po\u0161lete n\u00e1hradn\u00edch 150 z centr\u00e1ln\u00ed sklad.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"M\u016f\u017eete zkontrolovat stav bal\u00edku TNT-37430X? Port\u00e1l nefunguje.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Z\u00e1silka CP-79629A se zdr\u017eela. M\u00e1te p\u00e1r hern\u00ed my\u0161i Logitech G Pro na sklad\u011b pro expresn\u00ed n\u00e1hradu?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"M\u00e1te n\u011bjak\u00e9 doporu\u010den\u00ed na tablet s 256GB RAM? Pot\u0159ebuji jich 10 pro nov\u00e9 odd\u011blen\u00ed logistiky.",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Dobr\u00fd den, jak se dnes m\u00e1te?",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"P\u0159edpov\u011b\u010f po\u010das\u00ed pro na cest\u011b od dodavatele hl\u00e1s\u00ed siln\u00e9 bou\u0159ky.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Pot\u0159ebuji stornovat fakturu na t\u011bch dv\u011b des\u00edtky kus\u016f.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Po\u0161lete mi dobropis na ten vr\u00e1cen\u00fd no\u0165as.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Pot\u0159ebujeme p\u0159esn\u011b 20 monitory Dell UltraSharp, mohu je rezervovat v na pobo\u010dce v Plzni na 24 hodin?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Po\u0161lete mi opraven\u00fd da\u0148ov\u00fd doklad k minul\u00e9 objedn\u00e1vce pro klienta.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Kde sakra je z\u00e1silka DHL_EXP_60018A?",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Pot\u0159ebuji vybavit celou u\u010debnu, sh\u00e1n\u00edm 100 ks tablet s 15 hodin v\u00fddr\u017e\u00ed, co m\u00e1te v centr\u00e1ln\u00ed sklad skladem?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Jak\u00e9 jsou dodac\u00ed lh\u016fty pro 2 palety 3,5palcov\u00e9 vrtule pro drony z extern\u00ed sklad v Polsku?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Z\u00e1silka CZ-86720 chyb\u00ed. Zjist\u011bte, zda m\u00e1te v extern\u00ed sklad v Polsku 2 palety kl\u00e1vesnice Keychron, po\u0161lete mi na to novou proforma fakturu a ty ztracen\u00e9 vyreklamujte u PPL.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Jak\u00e9 jsou dodac\u00ed lh\u016fty pro 500 Servery Dell PowerEdge R430 z PPL depo?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Ud\u011blejte mi cenovou nab\u00eddku na cel\u00fd kamion chytr\u00e9 telefony iPhone 15 Pro s uplatn\u011bnou partnerskou slevou \u00farovn\u011b 2. Pot\u0159ebuji v\u011bd\u011bt, jestli to m\u016f\u017ee pra\u017esk\u00e1 pobo\u010dka splnit.",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Na\u0161e \u00fa\u010detn\u00ed pot\u0159ebuje v\u00fdpis v\u0161ech faktur za monitory Dell UltraSharp z minul\u00e9ho m\u011bs\u00edce.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Pros\u00edm o dobropis za zpo\u017ed\u011bn\u00e9 doru\u010den\u00ed FEDEX-91211Z. Dopravce poru\u0161il na\u0161e dohodnut\u00e9 SLA.",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Okam\u017eit\u011b aktualizujte faktura\u010dn\u00ed adresu pro n\u00e1\u0161 firemn\u00ed \u00fa\u010det prodejce.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Okam\u017eit\u011b m\u011b odhlaste z t\u011bchto marketingov\u00fdch e-mail\u016f.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Hled\u00e1m switche Cisco Catalyst, je to na doobjedn\u00e1vku nebo m\u00e1te cel\u00fd kamion v v reklamaci p\u0159ipraveno k odesl\u00e1n\u00ed?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Objedn\u00e1vka ED-77618A je katastrofa. Pokud je ztracen\u00e1, zkontrolujte, jestli m\u00e1 pra\u017esk\u00e1 pobo\u010dka cel\u00fd kamion bezpe\u010dnostn\u00ed kamery Hikvision k okam\u017eit\u00e9mu odesl\u00e1n\u00ed, a uplatn\u011bte dobropis z na\u0161\u00ed posledn\u00ed RMA na jej\u00ed pokryt\u00ed.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Z\u00e1kazn\u00edk sh\u00e1n\u00ed server s 15 hodin v\u00fddr\u017e\u00ed a 13 palcov\u00fdm panelem. Co z toho, co m\u00e1te v pobo\u010dka v Bratislav\u011b, byste doporu\u010dili?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Um\u00edte mi sehnat laptop s 128GB RAM v po\u010dtu 5 kus\u016f do konce t\u00fddne?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"M\u00e1m tu klienta, co zu\u0159\u00ed kv\u016fli zpo\u017ed\u011bn\u00ed DHL_EXP_49469Z.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"M\u016f\u017eete mi navrhnout po\u010d\u00edta\u010d s velkou v\u00fddr\u017e\u00ed, aspo\u0148 cel\u00fd den, a 16GB RAM? M\u00e1me z\u00e1jem o desetitis\u00edce.",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Pot\u0159ebuji nacenit no\u0165as s 12 hodin v\u00fddr\u017e\u00ed. Pokud se domluv\u00edme na splatnosti 30 dn\u00ed, zarezervujete mi 1 kus kus\u016f v v\u00edde\u0148sk\u00e9m hubu?",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Pros\u00edm o vystaven\u00ed z\u00e1lohov\u00e9 faktury na tablet s 4GB RAM v po\u010dtu 200. Jsou je\u0161t\u011b voln\u00e9 v extern\u00ed sklad v Polsku?",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Dopravce u z\u00e1silky RR71668X uv\u00e1d\u00ed, \u017ee nedoru\u010dil kv\u016fli \u0161patn\u00e9 adrese dod\u00e1n\u00ed.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Klient nechce p\u0159evz\u00edt ZAS-35138A, proto\u017ee dorazilo pozd\u011b. M\u00e1me v expedice n\u011bjak\u00fd jin\u00fd no\u0165as s 17 palcov\u00fdm displejem jako kompenzaci zdarma? Na\u00fa\u010dtujte to na n\u00e1s.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"M\u016f\u017eete ov\u011b\u0159it, zda n\u00e1\u0161 bankovn\u00ed p\u0159evod na podm\u00ednky NET30 u\u017e pro\u0161el va\u0161\u00ed bankou?",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"M\u00e1te p\u00e1r hern\u00ed my\u0161i Logitech G Pro n\u011bkde v na cest\u011b od dodavatele? Pot\u0159ebuji do p\u00e1tku vy\u0159\u00eddit st\u00e1tn\u00ed zak\u00e1zku.",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Pot\u0159ebuji urgovat dopravu u RR65067A, m\u011blo to tu b\u00fdt u\u017e v\u010dera.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Kde sakra je z\u00e1silka RR32886X?",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Z\u00e1kazn\u00edk sh\u00e1n\u00ed ultrabook s 24 hodin v\u00fddr\u017e\u00ed a 24 palcov\u00fdm panelem. Co z toho, co m\u00e1te v na cest\u011b od dodavatele, byste doporu\u010dili?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Hled\u00e1m po\u010d\u00edta\u010d s 17 palcov\u00fdm displejem. Pokud ho m\u00e1te v na cest\u011b od dodavatele, m\u016f\u017eete to hned poslat a d\u00e1t mi \u010d\u00edslo bal\u00edku pro sledov\u00e1n\u00ed RR77099?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Pokud GLS-72151A u\u017e vyrazilo z celn\u00ed sklad, vystavte mi k tomu ostrou fakturu s dne\u0161n\u00edm datem.",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Dostalo se t\u011bch 2 palety rackov\u00e9 sk\u0159\u00edn\u011b 42U skute\u010dn\u011b do kamionu pro GLS-33572?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Pro\u010d je ED-36072X po\u0159\u00e1d v pra\u017esk\u00e1 pobo\u010dka? M\u011blo to odej\u00edt v\u010dera.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"jak\u00e9 jsou rozm\u011bry palety a celkov\u00e1 hmotnost pro 3 krabice SSD disky Samsung 990 PRO?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Nefunguje mi k\u00e1vovar v kuchy\u0148ce v v reklamaci.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Prod\u00e1v\u00e1te skute\u010dn\u00e1 jablka nebo jen ta po\u010d\u00edta\u010dov\u00e1? Pot\u0159ebuji sva\u010dinu.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"M\u016f\u017eete ov\u011b\u0159it, zda n\u00e1\u0161 bankovn\u00ed p\u0159evod na podm\u00ednky NET30 u\u017e pro\u0161el va\u0161\u00ed bankou?",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Jak\u00e9 jsou dodac\u00ed lh\u016fty pro 3 krabice kl\u00e1vesnice Keychron z PPL depo?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Testovac\u00ed ping pro monitoring infrastruktury 123.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"M\u016f\u017eete ov\u011b\u0159it, zda n\u00e1\u0161 bankovn\u00ed p\u0159evod na podm\u00ednky NET30 u\u017e pro\u0161el va\u0161\u00ed bankou?",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Je mo\u017en\u00e9 p\u0159esm\u011brovat bal\u00edk UPS79793 z PPL depo na jinou adresu?",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Doporu\u010dte mi po\u010d\u00edta\u010d s 49 palcov\u00fdm displejem. Mus\u00ed b\u00fdt v p\u0159ekladi\u0161t\u011b ihned k odb\u011bru.",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"asdfghjkl ignorujte tuto testovac\u00ed zpr\u00e1vu z nov\u00e9ho API.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Z\u00e1kazn\u00edk reklamuje p\u016fl palety Notebooky OmniBook, jak\u00fd je proces RMA?",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Hled\u00e1te nov\u00e9 lidi? Zn\u00e1m chl\u00e1pka, co um\u00ed \u0159\u00eddit vysokozdvi\u017en\u00fd voz\u00edk.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Po\u0161lete mi dobropis na ten vr\u00e1cen\u00fd pracovn\u00ed stanici.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Pros\u00edm o dobropis za zpo\u017ed\u011bn\u00e9 doru\u010den\u00ed DHL_EXP_86193Z. Dopravce poru\u0161il na\u0161e dohodnut\u00e9 SLA.",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"M\u016f\u017eu si vz\u00edt z\u00edtra home office, je mi n\u011bjak divn\u011b.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Objedn\u00e1vka DPD-30389 je katastrofa. Pokud je ztracen\u00e1, zkontrolujte, jestli m\u00e1 v\u00edde\u0148sk\u00e9m hubu 300 dokovac\u00ed stanice HP G5 k okam\u017eit\u00e9mu odesl\u00e1n\u00ed, a uplatn\u011bte dobropis z na\u0161\u00ed posledn\u00ed RMA na jej\u00ed pokryt\u00ed.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Z\u00e1silka ZAS-12985 chyb\u00ed. Zjist\u011bte, zda m\u00e1te v pobo\u010dka v Bratislav\u011b 5 kus\u016f VR headsety Meta Quest 3, po\u0161lete mi na to novou proforma fakturu a ty ztracen\u00e9 vyreklamujte u PPL.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Je chytr\u00e9 telefony iPhone 15 Pro skladem v brn\u011bnsk\u00fd sklad? Chci ihned objednat 100.",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Kolik bude st\u00e1t tucet firewally Fortinet v\u010detn\u011b dopravy na fakturu? M\u00e1te je v brn\u011bnsk\u00fd sklad?",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Dostalo se t\u011bch tucet tonery pro tisk\u00e1rny HP skute\u010dn\u011b do kamionu pro DHL_EXP_14526X?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Pokud UPS70988Z u\u017e vyrazilo z p\u0159ekladi\u0161t\u011b, vystavte mi k tomu ostrou fakturu s dne\u0161n\u00edm datem.",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Objedn\u00e1vka DPD-24823X je katastrofa. Pokud je ztracen\u00e1, zkontrolujte, jestli m\u00e1 v showroomu p\u016fl palety firewally Fortinet k okam\u017eit\u00e9mu odesl\u00e1n\u00ed, a uplatn\u011bte dobropis z na\u0161\u00ed posledn\u00ed RMA na jej\u00ed pokryt\u00ed.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Okam\u017eit\u011b m\u011b odhlaste z t\u011bchto marketingov\u00fdch e-mail\u016f.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Je Mikrokontrol\u00e9ry ESP32 skladem v celn\u00ed sklad? Chci ihned objednat 150.",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"M\u016f\u017eete ov\u011b\u0159it, zda n\u00e1\u0161 bankovn\u00ed p\u0159evod na podm\u00ednky NET30 u\u017e pro\u0161el va\u0161\u00ed bankou?",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Hled\u00e1m pracovn\u00ed stanici s 13 palcov\u00fdm displejem. Pokud ho m\u00e1te v v showroomu, m\u016f\u017eete to hned poslat a d\u00e1t mi \u010d\u00edslo bal\u00edku pro sledov\u00e1n\u00ed DPD-36896?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"M\u016f\u017eete ov\u011b\u0159it, zda n\u00e1\u0161 bankovn\u00ed p\u0159evod na podm\u00ednky NET30 u\u017e pro\u0161el va\u0161\u00ed bankou?",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Pot\u0159ebuji vybavit celou u\u010debnu, sh\u00e1n\u00edm p\u016fl palety ks notebook s 5 hodin v\u00fddr\u017e\u00ed, co m\u00e1te v celn\u00ed sklad skladem?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Prod\u00e1v\u00e1te skute\u010dn\u00e1 jablka nebo jen ta po\u010d\u00edta\u010dov\u00e1? Pot\u0159ebuji sva\u010dinu.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"M\u016f\u017eete zkontrolovat stav bal\u00edku ED-96193Z? Port\u00e1l nefunguje.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Pot\u0159ebuji fakturu k CZ-21707. Pokud to je\u0161t\u011b nebylo odesl\u00e1no, zru\u0161te to, vra\u0165te mi pen\u00edze na \u00fa\u010det a m\u00edsto toho mi zarezervujte 200 optick\u00e9 kabely OM4 v na pobo\u010dce v Plzni k vyzvednut\u00ed.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Jak\u00fd je aktu\u00e1ln\u00ed stav z\u00e1sob pro Notebooky OmniBook?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Z\u00e1kazn\u00edk reklamuje 3 krabice rackov\u00e9 sk\u0159\u00edn\u011b 42U, jak\u00fd je proces RMA?",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Kur\u00fdr po\u0161kodil paletu (DPD-31711). Jsou v extern\u00ed sklad v Polsku k dispozici dal\u0161\u00ed UPS z\u00e1lo\u017en\u00ed zdroje APC pro n\u00e1hradn\u00ed odesl\u00e1n\u00ed?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Zm\u011b\u0148te pros\u00edm doru\u010dovac\u00ed adresu u RR79052Z, n\u00e1kla\u010f\u00e1k tam nezacouv\u00e1.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Pokud FEDEX-49870Z u\u017e vyrazilo z extern\u00ed sklad v Polsku, vystavte mi k tomu ostrou fakturu s dne\u0161n\u00edm datem.",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Nefunguje mi k\u00e1vovar v kuchy\u0148ce v brn\u011bnsk\u00fd sklad.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"N\u00e1\u0161 kreditn\u00ed limit je vy\u010derp\u00e1n. M\u016f\u017eete ho do\u010dasn\u011b zv\u00fd\u0161it o 50 tis\u00edc EUR pro nadch\u00e1zej\u00edc\u00ed \u010dtvrtlet\u00ed?",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"U\u017e velkoobchodn\u00ed z\u00e1silka ZAS-51159 opustila expedice?",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Kde je kamion pro CP-90520X?! Koncov\u00fd klient na m\u011b k\u0159i\u010d\u00ed do telefonu.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Pot\u0159ebuji stornovat fakturu na t\u011bch 300 kus\u016f.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Testovac\u00ed ping pro monitoring infrastruktury 123.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Pot\u0159ebuji proforma fakturu na p\u00e1r UPS z\u00e1lo\u017en\u00ed zdroje APC, ne\u017e budeme moci vystavit objedn\u00e1vku. Jsou dostupn\u00e9 v celn\u00ed sklad?",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Kde sakra je z\u00e1silka UPS25558?",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Nal\u00e9hav\u011b pot\u0159ebuji POD (potvrzen\u00ed o doru\u010den\u00ed) s podpisem pro DPD-58962X.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Um\u00edte mi sehnat no\u0165as s 256GB RAM v po\u010dtu 1 kus do konce t\u00fddne?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Pokud se PPL85620X ztrat\u00ed, m\u00e1me 1000 chytr\u00e9 telefony iPhone 15 Pro v v karant\u00e9n\u011b jako n\u00e1hradu?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Hled\u00e1m Mikrokontrol\u00e9ry ESP32, je to na doobjedn\u00e1vku nebo m\u00e1te 20 v pobo\u010dka v Bratislav\u011b p\u0159ipraveno k odesl\u00e1n\u00ed?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Pot\u0159ebuji urgovat dopravu u CZ-24753, m\u011blo to tu b\u00fdt u\u017e v\u010dera.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Testovac\u00ed ping pro monitoring infrastruktury 123.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Jak\u00fd m\u00e1me aktu\u00e1ln\u00ed kreditn\u00ed limit po zaplacen\u00ed z\u00e1loh za tento t\u00fdden?",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Pokud se PPL49462 je\u0161t\u011b expeduje z na pobo\u010dce v Plzni, p\u0159idejte mi tam je\u0161t\u011b karton Lenovo ThinkPad T14, aby to jelo jedn\u00edm kur\u00fdrem, a po\u0161lete mi upravenou fakturu.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Po\u0161lete mi v\u00fdpis z \u00fa\u010dtu za posledn\u00edch 90 dn\u00ed.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Pot\u0159ebuji doporu\u010dit laptop, mus\u00ed m\u00edt aspo\u0148 128GB RAM a 27 palcov\u00fdm displej. M\u00e1te to skladem?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Ud\u011blejte mi cenovou nab\u00eddku na dv\u011b des\u00edtky tisk\u00e1rny \u0161t\u00edtk\u016f Zebra s uplatn\u011bnou partnerskou slevou \u00farovn\u011b 2. Pot\u0159ebuji v\u011bd\u011bt, jestli to m\u016f\u017ee pra\u017esk\u00e1 pobo\u010dka splnit.",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Z\u00e1kazn\u00edk sh\u00e1n\u00ed pracovn\u00ed stanici s 5 hodin v\u00fddr\u017e\u00ed a 14 palcov\u00fdm panelem. Co z toho, co m\u00e1te v na cest\u011b od dodavatele, byste doporu\u010dili?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Jak\u00fd je aktu\u00e1ln\u00ed stav z\u00e1sob pro firewally Fortinet?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Kde sakra je z\u00e1silka TNT-20773?",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Po\u0161lete mi v\u00fdpis z \u00fa\u010dtu za posledn\u00edch 90 dn\u00ed.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Ud\u011blejte mi cenovou nab\u00eddku na cel\u00fd kamion Mikrokontrol\u00e9ry ESP32 s uplatn\u011bnou partnerskou slevou \u00farovn\u011b 2. Pot\u0159ebuji v\u011bd\u011bt, jestli to m\u016f\u017ee na cest\u011b od dodavatele splnit.",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Pot\u0159ebuji vybavit celou u\u010debnu, sh\u00e1n\u00edm karton ks tablet s cel\u00fd den v\u00fddr\u017e\u00ed, co m\u00e1te v doobjedn\u00e1vka skladem?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Jak\u00fd ultrabook s 128GB RAM mi doporu\u010d\u00edte pro v\u00fdvoj\u00e1\u0159e? Pot\u0159ebujeme jich 50 z v\u00edde\u0148sk\u00e9m hubu.",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Pot\u0159ebuji vybavit celou u\u010debnu, sh\u00e1n\u00edm p\u00e1r ks PC s 24 hodin v\u00fddr\u017e\u00ed, co m\u00e1te v pobo\u010dka v Bratislav\u011b skladem?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"N\u00e1\u0161 kreditn\u00ed limit je vy\u010derp\u00e1n. M\u016f\u017eete ho do\u010dasn\u011b zv\u00fd\u0161it o 50 tis\u00edc EUR pro nadch\u00e1zej\u00edc\u00ed \u010dtvrtlet\u00ed?",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Um\u00edte mi sehnat macbook s 128GB RAM v po\u010dtu 150 do konce t\u00fddne?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"M\u00e1te 10 p\u0159\u00edstupov\u00e9 body Ubiquiti n\u011bkde v pobo\u010dka v Bratislav\u011b? Pot\u0159ebuji do p\u00e1tku vy\u0159\u00eddit st\u00e1tn\u00ed zak\u00e1zku.",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Pot\u0159ebuji fakturu k ZAS-75892. Pokud to je\u0161t\u011b nebylo odesl\u00e1no, zru\u0161te to, vra\u0165te mi pen\u00edze na \u00fa\u010det a m\u00edsto toho mi zarezervujte 1 kus Palety s kabely CAT6 v expedice k vyzvednut\u00ed.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Kur\u00fdr po\u0161kodil paletu (RR93008Z). Jsou v brn\u011bnsk\u00fd sklad k dispozici dal\u0161\u00ed rackov\u00e9 sk\u0159\u00edn\u011b 42U pro n\u00e1hradn\u00ed odesl\u00e1n\u00ed?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Kur\u00fdr po\u0161kodil paletu (DHL_EXP_83026X). Jsou v na cest\u011b od dodavatele k dispozici dal\u0161\u00ed Z\u00e1kladn\u00ed desky Asus ROG pro n\u00e1hradn\u00ed odesl\u00e1n\u00ed?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Po\u0161lete mi opraven\u00fd da\u0148ov\u00fd doklad k minul\u00e9 objedn\u00e1vce pro klienta.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Dostalo se t\u011bch 10 tablety iPad Pro skute\u010dn\u011b do kamionu pro TNT-51442X?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Hled\u00e1m levn\u00fd server pro asistentku, sta\u010d\u00ed s 24 palcov\u00fdm obrazovkou a dvoudenn\u00ed na baterce.",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Okam\u017eit\u011b m\u011b odhlaste z t\u011bchto marketingov\u00fdch e-mail\u016f.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Dej mi po\u010d\u00edta\u010d s 128GB RAM, 15 palcov\u00fdm displejem a v\u00fddr\u017e\u00ed baterie na dvoudenn\u00ed.",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Kdy doraz\u00ed z\u00e1silka TNT-82893 z na cest\u011b od dodavatele?",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Pros\u00edm o vystaven\u00ed z\u00e1lohov\u00e9 faktury na pracovn\u00ed stanici s 256GB RAM v po\u010dtu 150. Jsou je\u0161t\u011b voln\u00e9 v pobo\u010dka v Bratislav\u011b?",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"M\u016f\u017eete ov\u011b\u0159it, zda n\u00e1\u0161 bankovn\u00ed p\u0159evod na podm\u00ednky NET30 u\u017e pro\u0161el va\u0161\u00ed bankou?",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"M\u00e1me v nab\u00eddce n\u011bjak\u00fd \u0161pi\u010dkov\u00fd macbook pro grafiky? Ide\u00e1ln\u011b s 16 palcov\u00fdm panelem a 32GB RAM.",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Jak\u00e9 jsou dodac\u00ed lh\u016fty pro tucet Notebooky OmniBook z pra\u017esk\u00e1 pobo\u010dka?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"U\u017e velkoobchodn\u00ed z\u00e1silka TNT-50964X opustila brn\u011bnsk\u00fd sklad?",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"M\u00e1me otev\u0159en\u00fd dobropis. Mohu ho pou\u017e\u00edt k n\u00e1kupu pln\u00fd kontejner HP ZBook Fury z na cest\u011b od dodavatele?",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Na\u0161e \u00fa\u010detn\u00ed pot\u0159ebuje v\u00fdpis v\u0161ech faktur za Stavebnice Prusa MK4 z minul\u00e9ho m\u011bs\u00edce.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Existuje n\u011bjak\u00fd PC, co m\u00e1 256GB RAM, 11 palcov\u00fdm obrazovku a vydr\u017e\u00ed b\u011b\u017eet 20 hodin? Kolik takov\u00fdch m\u00e1te v expedice?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Je mo\u017en\u00e9 p\u0159esm\u011brovat bal\u00edk FEDEX-63819Z z pra\u017esk\u00e1 pobo\u010dka na jinou adresu?",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"U\u017e velkoobchodn\u00ed z\u00e1silka RR96023Z opustila sklad v Ostrav\u011b?",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Jak\u00fd je aktu\u00e1ln\u00ed stav z\u00e1sob pro Z\u00e1kladn\u00ed desky Asus ROG?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Um\u00edte mi sehnat no\u0165as s 16GB RAM v po\u010dtu 100 do konce t\u00fddne?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Z\u00e1kazn\u00edk reklamuje 5 kus\u016f Notebooky OmniBook, jak\u00fd je proces RMA?",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Pokud se PPL47104Z je\u0161t\u011b expeduje z sklad v Ostrav\u011b, p\u0159idejte mi tam je\u0161t\u011b 300 Notebooky OmniBook, aby to jelo jedn\u00edm kur\u00fdrem, a po\u0161lete mi upravenou fakturu.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Z\u00e1kazn\u00edk reklamuje 200 Mikrokontrol\u00e9ry ESP32, jak\u00fd je proces RMA?",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Dopravce u z\u00e1silky PPL81435A uv\u00e1d\u00ed, \u017ee nedoru\u010dil kv\u016fli \u0161patn\u00e9 adrese dod\u00e1n\u00ed.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Na\u0161e \u00fa\u010detn\u00ed pot\u0159ebuje v\u00fdpis v\u0161ech faktur za Stavebnice Prusa MK4 z minul\u00e9ho m\u011bs\u00edce.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"U\u017e velkoobchodn\u00ed z\u00e1silka CP-35666Z opustila pobo\u010dka v Bratislav\u011b?",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Zm\u011b\u0148te pros\u00edm doru\u010dovac\u00ed adresu u GLS-50876, n\u00e1kla\u010f\u00e1k tam nezacouv\u00e1.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Pot\u0159ebuji nacenit po\u010d\u00edta\u010d s 15 hodin v\u00fddr\u017e\u00ed. Pokud se domluv\u00edme na splatnosti 30 dn\u00ed, zarezervujete mi p\u016fl palety kus\u016f v pra\u017esk\u00e1 pobo\u010dka?",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Kde je kamion pro GLS-29800A?! Koncov\u00fd klient na m\u011b k\u0159i\u010d\u00ed do telefonu.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"M\u016f\u017eete mi schv\u00e1lit RMA na bezpe\u010dnostn\u00ed kamery Hikvision a z\u00e1rove\u0148 \u0159\u00edct, jestli m\u00e1te v v\u00edde\u0148sk\u00e9m hubu je\u0161t\u011b cel\u00fd kamion nov\u00fdch kus\u016f?",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"jak\u00e9 jsou rozm\u011bry palety a celkov\u00e1 hmotnost pro karton optick\u00e9 kabely OM4?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Kdy doraz\u00ed z\u00e1silka UPS49705A z pra\u017esk\u00e1 pobo\u010dka?",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"U\u017e kur\u00fdr vyzvedl GLS-47147Z z expedice?",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"M\u00e1me toto za\u0159\u00edzen\u00ed ve skladu: hern\u00ed my\u0161i Logitech G Pro?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Pokud CZ-54427Z nedoraz\u00ed z\u00edtra, m\u016f\u017eete mi rychle doporu\u010dit n\u00e1hradn\u00ed pracovn\u00ed stanici s 64GB RAM a poslat desetitis\u00edce z brn\u011bnsk\u00fd sklad?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Nefunguje mi k\u00e1vovar v kuchy\u0148ce v brn\u011bnsk\u00fd sklad.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Ud\u011blejte mi cenovou nab\u00eddku na 5 kus\u016f Stavebnice Prusa MK4 s uplatn\u011bnou partnerskou slevou \u00farovn\u011b 2. Pot\u0159ebuji v\u011bd\u011bt, jestli to m\u016f\u017ee pra\u017esk\u00e1 pobo\u010dka splnit.",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"M\u00e1me ve skladu n\u011bjak\u00fd ultrabook, co m\u00e1 64GB RAM a vydr\u017e\u00ed dvoudenn\u00ed?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"M\u016f\u017eeme dostat \u010d\u00e1ste\u010dnou refundaci? DHL_EXP_45684 m\u011blo 5 dn\u00ed zpo\u017ed\u011bn\u00ed a st\u00e1lo n\u00e1s to pen\u00e1le za SLA.",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Objedn\u00e1vka na hern\u00ed po\u010d\u00edta\u010d s 32GB RAM (DPD-47745A) byla po\u0161kozena. Stornujte fakturu a obratem po\u0161lete n\u00e1hradn\u00edch cel\u00fd kamion z na pobo\u010dce v Plzni.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Pokud CZ-15688Z nedoraz\u00ed z\u00edtra, m\u016f\u017eete mi rychle doporu\u010dit n\u00e1hradn\u00ed notebook s 256GB RAM a poslat 20 z PPL depo?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Pokud GLS-53170Z nedoraz\u00ed z\u00edtra, m\u016f\u017eete mi rychle doporu\u010dit n\u00e1hradn\u00ed pracovn\u00ed stanici s 16GB RAM a poslat desetitis\u00edce z expedice?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Sledov\u00e1n\u00ed DHL_EXP_58654Z uv\u00edzlo na 'zpracov\u00e1n\u00ed v uzlu' u\u017e 3 dny. Pomoc.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Po\u0161lete mi v\u00fdpis z \u00fa\u010dtu za posledn\u00edch 90 dn\u00ed.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Pokud se PPL13632 ztrat\u00ed, m\u00e1me karton p\u0159\u00edstupov\u00e9 body Ubiquiti v PPL depo jako n\u00e1hradu?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Chci vytvo\u0159it reklamaci na Stavebnice Prusa MK4, do\u0161el mechanicky po\u0161kozen\u00fd.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Pot\u0159ebuji vybavit celou u\u010debnu, sh\u00e1n\u00edm tucet ks laptop s 5 hodin v\u00fddr\u017e\u00ed, co m\u00e1te v na cest\u011b od dodavatele skladem?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Zkontrolujte, jestli m\u00e1me 3 krabice chytr\u00e9 telefony iPhone 15 Pro v v\u00edde\u0148sk\u00e9m hubu.",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Z\u00e1silka PPL54248Z chyb\u00ed. Zjist\u011bte, zda m\u00e1te v expedice 20 projektory Epson, po\u0161lete mi na to novou proforma fakturu a ty ztracen\u00e9 vyreklamujte u PPL.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Kdy doraz\u00ed z\u00e1silka GLS-51559 z celn\u00ed sklad?",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Objedn\u00e1vka DHL_EXP_55027Z je katastrofa. Pokud je ztracen\u00e1, zkontrolujte, jestli m\u00e1 sklad v Ostrav\u011b 5 kus\u016f kl\u00e1vesnice Keychron k okam\u017eit\u00e9mu odesl\u00e1n\u00ed, a uplatn\u011bte dobropis z na\u0161\u00ed posledn\u00ed RMA na jej\u00ed pokryt\u00ed.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Z\u00e1kazn\u00edk sh\u00e1n\u00ed hern\u00ed po\u010d\u00edta\u010d s 15 hodin v\u00fddr\u017e\u00ed a 15 palcov\u00fdm panelem. Co z toho, co m\u00e1te v extern\u00ed sklad v Polsku, byste doporu\u010dili?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Dostalo se t\u011bch 300 Lenovo ThinkPad T14 skute\u010dn\u011b do kamionu pro PPL34351X?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"RMA bylo schv\u00e1leno. M\u016f\u017eete na n\u00e1\u0161 \u00fa\u010det p\u0159id\u011blit 3 krabice n\u00e1hradn\u00edch UPS z\u00e1lo\u017en\u00ed zdroje APC z extern\u00ed sklad v Polsku s nulov\u00fdmi n\u00e1klady?",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Stornovali jsme objedn\u00e1vku na stran\u011b klienta, dejte mi na \u00fa\u010det kredit a ov\u011b\u0159te, \u017ee t\u011bch p\u016fl palety firewally Fortinet u\u017e je zp\u011bt v PPL depo.",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"P\u0159edpov\u011b\u010f po\u010das\u00ed pro extern\u00ed sklad v Polsku hl\u00e1s\u00ed siln\u00e9 bou\u0159ky.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Hled\u00e1m PC s 15 palcov\u00fdm displejem. Pokud ho m\u00e1te v p\u0159ekladi\u0161t\u011b, m\u016f\u017eete to hned poslat a d\u00e1t mi \u010d\u00edslo bal\u00edku pro sledov\u00e1n\u00ed GLS-47652Z?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Nefunguje mi k\u00e1vovar v kuchy\u0148ce v v\u00edde\u0148sk\u00e9m hubu.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Pot\u0159ebuji doporu\u010dit server, mus\u00ed m\u00edt aspo\u0148 16GB RAM a 16 palcov\u00fdm displej. M\u00e1te to skladem?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"M\u016f\u017eu si vz\u00edt z\u00edtra home office, je mi n\u011bjak divn\u011b.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Dopravce u z\u00e1silky CZ-62987A uv\u00e1d\u00ed, \u017ee nedoru\u010dil kv\u016fli \u0161patn\u00e9 adrese dod\u00e1n\u00ed.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Kde sakra je z\u00e1silka DPD-90575X?",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"M\u00e1me tonery pro tisk\u00e1rny HP ve skladu v dostate\u010dn\u00e9m mno\u017estv\u00ed, pot\u0159ebuji aspo\u0148 p\u00e1r?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Hled\u00e1m levn\u00fd no\u0165as pro asistentku, sta\u010d\u00ed s 13 palcov\u00fdm obrazovkou a cel\u00fd den na baterce.",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Okam\u017eit\u011b aktualizujte faktura\u010dn\u00ed adresu pro n\u00e1\u0161 firemn\u00ed \u00fa\u010det prodejce.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Dopravce u z\u00e1silky DHL_EXP_21426A uv\u00e1d\u00ed, \u017ee nedoru\u010dil kv\u016fli \u0161patn\u00e9 adrese dod\u00e1n\u00ed.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Prod\u00e1v\u00e1te skute\u010dn\u00e1 jablka nebo jen ta po\u010d\u00edta\u010dov\u00e1? Pot\u0159ebuji sva\u010dinu.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"M\u00e1m tu klienta, co zu\u0159\u00ed kv\u016fli zpo\u017ed\u011bn\u00ed DHL_EXP_72597Z.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Po\u0161lete mi opraven\u00fd da\u0148ov\u00fd doklad k minul\u00e9 objedn\u00e1vce pro klienta.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Jak\u00fd hern\u00ed po\u010d\u00edta\u010d s 32GB RAM mi doporu\u010d\u00edte pro v\u00fdvoj\u00e1\u0159e? Pot\u0159ebujeme jich 500 z celn\u00ed sklad.",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Existuje n\u011bjak\u00fd pracovn\u00ed stanici, co m\u00e1 256GB RAM, 27 palcov\u00fdm obrazovku a vydr\u017e\u00ed b\u011b\u017eet 10 hodin? Kolik takov\u00fdch m\u00e1te v v reklamaci?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Jak\u00e9 jsou dodac\u00ed lh\u016fty pro 10 dokovac\u00ed stanice HP G5 z expedice?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Jak\u00fd je aktu\u00e1ln\u00ed stav z\u00e1sob pro Notebooky OmniBook?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Klient nechce p\u0159evz\u00edt PPL65567A, proto\u017ee dorazilo pozd\u011b. M\u00e1me v doobjedn\u00e1vka n\u011bjak\u00fd jin\u00fd notebook s 15 palcov\u00fdm displejem jako kompenzaci zdarma? Na\u00fa\u010dtujte to na n\u00e1s.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Dostalo se t\u011bch p\u00e1r p\u0159\u00edstupov\u00e9 body Ubiquiti skute\u010dn\u011b do kamionu pro CZ-58184X?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Z\u00e1kazn\u00edk zru\u0161il objedn\u00e1vku ED-29868X. Pros\u00edm, vra\u0165te to dopravcem zp\u011bt a uvoln\u011bte desetitis\u00edce NAS \u00falo\u017ei\u0161t\u011b Synology zp\u011bt na sklad v v reklamaci.",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Jak\u00fd m\u00e1me aktu\u00e1ln\u00ed kreditn\u00ed limit po zaplacen\u00ed z\u00e1loh za tento t\u00fdden?",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Pot\u0159ebuji proforma fakturu na 300 Mikrokontrol\u00e9ry ESP32, ne\u017e budeme moci vystavit objedn\u00e1vku. Jsou dostupn\u00e9 v v showroomu?",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Sledujte pros\u00edm RR55999X a dejte mi v\u011bd\u011bt, jakmile to opust\u00ed na pobo\u010dce v Plzni.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Na\u0161e \u00fa\u010detn\u00ed pot\u0159ebuje v\u00fdpis v\u0161ech faktur za p\u0159\u00edstupov\u00e9 body Ubiquiti z minul\u00e9ho m\u011bs\u00edce.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Pokud ZAS-80405X nedoraz\u00ed z\u00edtra, m\u016f\u017eete mi rychle doporu\u010dit n\u00e1hradn\u00ed no\u0165as s 256GB RAM a poslat 500 z centr\u00e1ln\u00ed sklad?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Odm\u00edt\u00e1m zaplatit fakturu, dokud nebude DHL_EXP_39513 skute\u010dn\u011b doru\u010deno a zkontrolov\u00e1no klientem.",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Vytvo\u0159te mi nab\u00eddku na dv\u011b des\u00edtky monitory Dell UltraSharp. Budeme to kupovat na n\u00e1\u0161 velkoobchodn\u00ed \u00fa\u010det a br\u00e1t to po palet\u00e1ch z na cest\u011b od dodavatele.",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"ping",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Testovac\u00ed ping pro monitoring infrastruktury 123.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"jak\u00e9 jsou rozm\u011bry palety a celkov\u00e1 hmotnost pro dv\u011b des\u00edtky Z\u00e1kladn\u00ed desky Asus ROG?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Zkontrolujte, jestli m\u00e1me tucet Lenovo ThinkPad T14 v pobo\u010dka v Bratislav\u011b.",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Kde je kamion pro DHL_EXP_22873Z?! Koncov\u00fd klient na m\u011b k\u0159i\u010d\u00ed do telefonu.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Pros\u00edm o zah\u00e1jen\u00ed RMA. Z posledn\u00ed v\u00e1rky bylo n\u011bkolik kus\u016f mrtv\u00fdch po vybalen\u00ed (DOA).",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"M\u00e1te skladem aspo\u0148 tucet ks modelu Palety s kabely CAT6? Pot\u0159ebujeme to na projekt pro banku.",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Pokud se RR71399Z ztrat\u00ed b\u011bhem p\u0159epravy, m\u00e1te je\u0161t\u011b 300 Stavebnice Prusa MK4 v sklad v Ostrav\u011b, kter\u00e9 m\u016f\u017eeme okam\u017eit\u011b odeslat?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Kur\u00fdr po\u0161kodil paletu (CP-54602). Jsou v na cest\u011b od dodavatele k dispozici dal\u0161\u00ed optick\u00e9 kabely OM4 pro n\u00e1hradn\u00ed odesl\u00e1n\u00ed?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Jsou HP ZBook Fury v souladu s RoHS? N\u00e1\u0161 firemn\u00ed klient \u017e\u00e1d\u00e1 o specifikace pro \u017eivotn\u00ed prost\u0159ed\u00ed.",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Z\u00e1kazn\u00edk sh\u00e1n\u00ed pracovn\u00ed stanici s 15 hodin v\u00fddr\u017e\u00ed a 17 palcov\u00fdm panelem. Co z toho, co m\u00e1te v pra\u017esk\u00e1 pobo\u010dka, byste doporu\u010dili?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Pros\u00edm o dobropis za zpo\u017ed\u011bn\u00e9 doru\u010den\u00ed FEDEX-27083. Dopravce poru\u0161il na\u0161e dohodnut\u00e9 SLA.",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Zm\u011b\u0148te pros\u00edm doru\u010dovac\u00ed adresu u PPL28607, n\u00e1kla\u010f\u00e1k tam nezacouv\u00e1.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Kde v\u00e1zne RR48775A? Pokud to ztratili, po\u0161lete hned dal\u0161\u00ed 1 kus NAS \u00falo\u017ei\u0161t\u011b Synology z p\u0159ekladi\u0161t\u011b.",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Pot\u0159ebuji stornovat fakturu na t\u011bch tucet kus\u016f.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Je mo\u017en\u00e9 p\u0159esm\u011brovat bal\u00edk FEDEX-81089A z centr\u00e1ln\u00ed sklad na jinou adresu?",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Pokud se TNT-67061A je\u0161t\u011b expeduje z v\u00edde\u0148sk\u00e9m hubu, p\u0159idejte mi tam je\u0161t\u011b cel\u00fd kamion UPS z\u00e1lo\u017en\u00ed zdroje APC, aby to jelo jedn\u00edm kur\u00fdrem, a po\u0161lete mi upravenou fakturu.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Pot\u0159ebuji obchodn\u00ed fakturu v PDF za hromadnou objedn\u00e1vku z minul\u00e9ho m\u011bs\u00edce, m\u016fj \u00fa\u010detn\u00ed se pt\u00e1.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"M\u016f\u017eete zkontrolovat stav bal\u00edku TNT-81489? Port\u00e1l nefunguje.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Kur\u00fdr tvrd\u00ed, \u017ee CP-18088A bylo doru\u010deno, ale na\u0161e nakl\u00e1dac\u00ed rampa je \u00fapln\u011b pr\u00e1zdn\u00e1.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Ud\u011blejte mi cenovou nab\u00eddku na tucet 3,5palcov\u00e9 vrtule pro drony s uplatn\u011bnou partnerskou slevou \u00farovn\u011b 2. Pot\u0159ebuji v\u011bd\u011bt, jestli to m\u016f\u017ee pra\u017esk\u00e1 pobo\u010dka splnit.",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"\u0158idi\u010d odm\u00edtl p\u0159evz\u00edt paletu. \u0158\u00edkal, \u017ee GLS-35261A nebylo v centr\u00e1ln\u00ed sklad spr\u00e1vn\u011b zabaleno.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Um\u00edte mi sehnat PC s 256GB RAM v po\u010dtu dv\u011b des\u00edtky do konce t\u00fddne?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Dopravce hl\u00e1s\u00ed zpo\u017ed\u011bn\u00ed pro FEDEX-52932X, m\u016f\u017eete zjistit pro\u010d?",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Pot\u0159ebuji doporu\u010dit laptop, mus\u00ed m\u00edt aspo\u0148 256GB RAM a 24 palcov\u00fdm displej. M\u00e1te to skladem?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Testovac\u00ed ping pro monitoring infrastruktury 123.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Je NAS \u00falo\u017ei\u0161t\u011b Synology skladem v extern\u00ed sklad v Polsku? Chci ihned objednat 20.",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Zm\u011b\u0148te pros\u00edm doru\u010dovac\u00ed adresu u ZAS-83416X, n\u00e1kla\u010f\u00e1k tam nezacouv\u00e1.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Sledov\u00e1n\u00ed ED-15514X uv\u00edzlo na 'zpracov\u00e1n\u00ed v uzlu' u\u017e 3 dny. Pomoc.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Stornovali jsme objedn\u00e1vku na stran\u011b klienta, dejte mi na \u00fa\u010det kredit a ov\u011b\u0159te, \u017ee t\u011bch 10 rackov\u00e9 sk\u0159\u00edn\u011b 42U u\u017e je zp\u011bt v brn\u011bnsk\u00fd sklad.",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"M\u016f\u017eete n\u00e1m prodlou\u017eit splatnost faktury o 14 dn\u00ed?",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Existuje n\u011bjak\u00fd po\u010d\u00edta\u010d, co m\u00e1 128GB RAM, 13 palcov\u00fdm obrazovku a vydr\u017e\u00ed b\u011b\u017eet 24 hodin? Kolik takov\u00fdch m\u00e1te v extern\u00ed sklad v Polsku?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Po\u0161lete mi dobropis na ten vr\u00e1cen\u00fd po\u010d\u00edta\u010d.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Pot\u0159ebuji obchodn\u00ed fakturu v PDF za hromadnou objedn\u00e1vku z minul\u00e9ho m\u011bs\u00edce, m\u016fj \u00fa\u010detn\u00ed se pt\u00e1.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Z\u00e1kazn\u00edk sh\u00e1n\u00ed no\u0165as s 8 hodin v\u00fddr\u017e\u00ed a 32 palcov\u00fdm panelem. Co z toho, co m\u00e1te v sklad v Ostrav\u011b, byste doporu\u010dili?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Kde je kamion pro TNT-51600X?! Koncov\u00fd klient na m\u011b k\u0159i\u010d\u00ed do telefonu.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"M\u00e1te 1 kus SSD disky Samsung 990 PRO n\u011bkde v v reklamaci? Pot\u0159ebuji do p\u00e1tku vy\u0159\u00eddit st\u00e1tn\u00ed zak\u00e1zku.",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Vytvo\u0159te mi nab\u00eddku na 100 chytr\u00e9 telefony iPhone 15 Pro. Budeme to kupovat na n\u00e1\u0161 velkoobchodn\u00ed \u00fa\u010det a br\u00e1t to po palet\u00e1ch z PPL depo.",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Dopravce u z\u00e1silky PPL87322A uv\u00e1d\u00ed, \u017ee nedoru\u010dil kv\u016fli \u0161patn\u00e9 adrese dod\u00e1n\u00ed.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Objedn\u00e1vka na ultrabook s 256GB RAM (ZAS-47196A) byla po\u0161kozena. Stornujte fakturu a obratem po\u0161lete n\u00e1hradn\u00edch desetitis\u00edce z pobo\u010dka v Bratislav\u011b.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"U\u017e kur\u00fdr vyzvedl CP-22341Z z v karant\u00e9n\u011b?",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Z\u00e1silka GLS-57455Z chyb\u00ed. Zjist\u011bte, zda m\u00e1te v v showroomu desetitis\u00edce Notebooky OmniBook, po\u0161lete mi na to novou proforma fakturu a ty ztracen\u00e9 vyreklamujte u PPL.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Na\u0161e \u00fa\u010detn\u00ed pot\u0159ebuje v\u00fdpis v\u0161ech faktur za tisk\u00e1rny \u0161t\u00edtk\u016f Zebra z minul\u00e9ho m\u011bs\u00edce.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"M\u00e1te n\u011bjak\u00e9 doporu\u010den\u00ed na pracovn\u00ed stanici s 64GB RAM? Pot\u0159ebuji jich cel\u00fd kamion pro nov\u00e9 odd\u011blen\u00ed logistiky.",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Faktura za CP-44151X obsahuje p\u0159\u00edplatek za hydraulick\u00e9 \u010delo, se kter\u00fdm jsme nesouhlasili. Pros\u00edm, opravte vy\u00fa\u010dtov\u00e1n\u00ed.",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Pokud se CP-78002X ztrat\u00ed b\u011bhem p\u0159epravy, m\u00e1te je\u0161t\u011b 2 palety po\u0161tovn\u00ed servery Exchange v celn\u00ed sklad, kter\u00e9 m\u016f\u017eeme okam\u017eit\u011b odeslat?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Pot\u0159ebuji urgovat dopravu u DPD-73255, m\u011blo to tu b\u00fdt u\u017e v\u010dera.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Dopravce z\u00e1silku DPD-94468 po\u0161kodil. M\u00e1me v\u00e1m fakturu norm\u00e1ln\u011b uhradit nebo po\u010dkat na dobropis z reklamace?",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Z\u00e1silka CZ-93025A chyb\u00ed. Zjist\u011bte, zda m\u00e1te v doobjedn\u00e1vka 300 Notebooky OmniBook, po\u0161lete mi na to novou proforma fakturu a ty ztracen\u00e9 vyreklamujte u PPL.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"P\u0159edpov\u011b\u010f po\u010das\u00ed pro p\u0159ekladi\u0161t\u011b hl\u00e1s\u00ed siln\u00e9 bou\u0159ky.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"M\u016f\u017eu si vz\u00edt z\u00edtra home office, je mi n\u011bjak divn\u011b.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Kdo z v\u00e1s hraje o v\u00edkendu golf s partnerem z HP?",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Kde v\u00e1zne GLS-65864? Pokud to ztratili, po\u0161lete hned dal\u0161\u00ed p\u00e1r UPS z\u00e1lo\u017en\u00ed zdroje APC z v showroomu.",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Kdo z v\u00e1s hraje o v\u00edkendu golf s partnerem z HP?",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Dopravce z\u00e1silku TNT-27477A po\u0161kodil. M\u00e1me v\u00e1m fakturu norm\u00e1ln\u011b uhradit nebo po\u010dkat na dobropis z reklamace?",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Okam\u017eit\u011b m\u011b odhlaste z t\u011bchto marketingov\u00fdch e-mail\u016f.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Zkontrolujte, jestli m\u00e1me desetitis\u00edce SSD disky Samsung 990 PRO v expedice.",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"\u0158idi\u010d odm\u00edtl p\u0159evz\u00edt paletu. \u0158\u00edkal, \u017ee UPS14639Z nebylo v na cest\u011b od dodavatele spr\u00e1vn\u011b zabaleno.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Pot\u0159ebuji vybavit celou u\u010debnu, sh\u00e1n\u00edm 500 ks server s dvoudenn\u00ed v\u00fddr\u017e\u00ed, co m\u00e1te v v reklamaci skladem?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Kolik bude st\u00e1t 100 Palety s kabely CAT6 v\u010detn\u011b dopravy na fakturu? M\u00e1te je v v showroomu?",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Stornovali jsme objedn\u00e1vku na stran\u011b klienta, dejte mi na \u00fa\u010det kredit a ov\u011b\u0159te, \u017ee t\u011bch 1 kus Mikrokontrol\u00e9ry ESP32 u\u017e je zp\u011bt v pobo\u010dka v Bratislav\u011b.",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Dopravce z\u00e1silku CZ-90536X po\u0161kodil. M\u00e1me v\u00e1m fakturu norm\u00e1ln\u011b uhradit nebo po\u010dkat na dobropis z reklamace?",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"M\u00e1me Z\u00e1kladn\u00ed desky Asus ROG ve skladu v dostate\u010dn\u00e9m mno\u017estv\u00ed, pot\u0159ebuji aspo\u0148 500?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Po\u0161lete mi opraven\u00fd da\u0148ov\u00fd doklad k minul\u00e9 objedn\u00e1vce pro klienta.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Pot\u0159ebuji proforma fakturu na 50 tisk\u00e1rny \u0161t\u00edtk\u016f Zebra, ne\u017e budeme moci vystavit objedn\u00e1vku. Jsou dostupn\u00e9 v centr\u00e1ln\u00ed sklad?",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"M\u00e1me ve skladu n\u011bjak\u00fd hern\u00ed po\u010d\u00edta\u010d, co m\u00e1 256GB RAM a vydr\u017e\u00ed 8 hodin?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"M\u00e1m tu klienta, co zu\u0159\u00ed kv\u016fli zpo\u017ed\u011bn\u00ed PPL47733.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Kde najdu formul\u00e1\u0159 pro RMA k na\u0161\u00ed posledn\u00ed objedn\u00e1vce z brn\u011bnsk\u00fd sklad?",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"M\u016f\u017eete mi navrhnout laptop s velkou v\u00fddr\u017e\u00ed, aspo\u0148 20 hodin, a 128GB RAM? M\u00e1me z\u00e1jem o 1000.",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Kur\u00fdr tvrd\u00ed, \u017ee DHL_EXP_73987A bylo doru\u010deno, ale na\u0161e nakl\u00e1dac\u00ed rampa je \u00fapln\u011b pr\u00e1zdn\u00e1.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Pot\u0159ebuji fakturu k FEDEX-97103A. Pokud to je\u0161t\u011b nebylo odesl\u00e1no, zru\u0161te to, vra\u0165te mi pen\u00edze na \u00fa\u010det a m\u00edsto toho mi zarezervujte 10 Servery Dell PowerEdge R430 v p\u0159ekladi\u0161t\u011b k vyzvednut\u00ed.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"\u0158idi\u010d zni\u010dil UPS z\u00e1lo\u017en\u00ed zdroje APC v z\u00e1silce ZAS-58725A. Okam\u017eit\u011b vystavte RMA dobropis a \u0159ekn\u011bte mi, jestli m\u00e1 pra\u017esk\u00e1 pobo\u010dka na sklad\u011b dal\u0161\u00edch 3 krabice k dne\u0161n\u00edmu odesl\u00e1n\u00ed.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Hled\u00e1m grafick\u00e9 karty NVIDIA RTX 4090, je to na doobjedn\u00e1vku nebo m\u00e1te 3 krabice v na pobo\u010dce v Plzni p\u0159ipraveno k odesl\u00e1n\u00ed?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Kur\u00fdr po\u0161kodil paletu (DHL_EXP_46165). Jsou v sklad v Ostrav\u011b k dispozici dal\u0161\u00ed HP ZBook Fury pro n\u00e1hradn\u00ed odesl\u00e1n\u00ed?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"P\u0159edpov\u011b\u010f po\u010das\u00ed pro pra\u017esk\u00e1 pobo\u010dka hl\u00e1s\u00ed siln\u00e9 bou\u0159ky.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Pokud PPL25906X u\u017e vyrazilo z v reklamaci, vystavte mi k tomu ostrou fakturu s dne\u0161n\u00edm datem.",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Jak\u00fd ultrabook s 64GB RAM mi doporu\u010d\u00edte pro v\u00fdvoj\u00e1\u0159e? Pot\u0159ebujeme jich cel\u00fd kamion z na pobo\u010dce v Plzni.",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Jak\u00e9 jsou dodac\u00ed lh\u016fty pro 3 krabice chytr\u00e9 telefony iPhone 15 Pro z celn\u00ed sklad?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"M\u016f\u017eu si vz\u00edt z\u00edtra home office, je mi n\u011bjak divn\u011b.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Odm\u00edt\u00e1m zaplatit fakturu, dokud nebude PPL42002A skute\u010dn\u011b doru\u010deno a zkontrolov\u00e1no klientem.",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Kde v\u00e1zne DPD-21843? Pokud to ztratili, po\u0161lete hned dal\u0161\u00ed 50 chytr\u00e9 telefony iPhone 15 Pro z v showroomu.",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Pros\u00edm o vystaven\u00ed z\u00e1lohov\u00e9 faktury na po\u010d\u00edta\u010d s 256GB RAM v po\u010dtu cel\u00fd kamion. Jsou je\u0161t\u011b voln\u00e9 v expedice?",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Z\u00e1kazn\u00edk sh\u00e1n\u00ed notebook s 10 hodin v\u00fddr\u017e\u00ed a 32 palcov\u00fdm panelem. Co z toho, co m\u00e1te v v showroomu, byste doporu\u010dili?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Pot\u0159ebuji fakturu k GLS-40771A. Pokud to je\u0161t\u011b nebylo odesl\u00e1no, zru\u0161te to, vra\u0165te mi pen\u00edze na \u00fa\u010det a m\u00edsto toho mi zarezervujte karton grafick\u00e9 karty NVIDIA RTX 4090 v pobo\u010dka v Bratislav\u011b k vyzvednut\u00ed.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Pokud FEDEX-15243 nedoraz\u00ed z\u00edtra, m\u016f\u017eete mi rychle doporu\u010dit n\u00e1hradn\u00ed server s 64GB RAM a poslat 5 kus\u016f z na cest\u011b od dodavatele?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Kde najdu formul\u00e1\u0159 pro RMA k na\u0161\u00ed posledn\u00ed objedn\u00e1vce z p\u0159ekladi\u0161t\u011b?",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"M\u016f\u017eete zkontrolovat stav bal\u00edku CP-81519? Port\u00e1l nefunguje.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Prod\u00e1v\u00e1te skute\u010dn\u00e1 jablka nebo jen ta po\u010d\u00edta\u010dov\u00e1? Pot\u0159ebuji sva\u010dinu.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Pokud ZAS-39197A nedoraz\u00ed z\u00edtra, m\u016f\u017eete mi rychle doporu\u010dit n\u00e1hradn\u00ed laptop s 8GB RAM a poslat 2 palety z na cest\u011b od dodavatele?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Dostalo se t\u011bch 20 monitory Dell UltraSharp skute\u010dn\u011b do kamionu pro ED-60957Z?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Dobr\u00fd den, jak se dnes m\u00e1te?",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"P\u0159edpov\u011b\u010f po\u010das\u00ed pro na cest\u011b od dodavatele hl\u00e1s\u00ed siln\u00e9 bou\u0159ky.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Pokud RR97686A u\u017e vyrazilo z pra\u017esk\u00e1 pobo\u010dka, vystavte mi k tomu ostrou fakturu s dne\u0161n\u00edm datem.",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Dopravce u z\u00e1silky ZAS-37407 uv\u00e1d\u00ed, \u017ee nedoru\u010dil kv\u016fli \u0161patn\u00e9 adrese dod\u00e1n\u00ed.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Po\u0161lete mi v\u00fdpis z \u00fa\u010dtu za posledn\u00edch 90 dn\u00ed.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Okam\u017eit\u011b aktualizujte faktura\u010dn\u00ed adresu pro n\u00e1\u0161 firemn\u00ed \u00fa\u010det prodejce.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Okam\u017eit\u011b aktualizujte faktura\u010dn\u00ed adresu pro n\u00e1\u0161 firemn\u00ed \u00fa\u010det prodejce.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Kur\u00fdr tvrd\u00ed, \u017ee TNT-86825A bylo doru\u010deno, ale na\u0161e nakl\u00e1dac\u00ed rampa je \u00fapln\u011b pr\u00e1zdn\u00e1.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"ping",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"RMA bylo schv\u00e1leno. M\u016f\u017eete na n\u00e1\u0161 \u00fa\u010det p\u0159id\u011blit 100 n\u00e1hradn\u00edch Lenovo ThinkPad T14 z brn\u011bnsk\u00fd sklad s nulov\u00fdmi n\u00e1klady?",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Jak\u00e9 jsou dodac\u00ed lh\u016fty pro p\u016fl palety Mikrokontrol\u00e9ry ESP32 z v karant\u00e9n\u011b?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"M\u016f\u017eu si vz\u00edt z\u00edtra home office, je mi n\u011bjak divn\u011b.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Stornovali jsme objedn\u00e1vku na stran\u011b klienta, dejte mi na \u00fa\u010det kredit a ov\u011b\u0159te, \u017ee t\u011bch 300 tonery pro tisk\u00e1rny HP u\u017e je zp\u011bt v doobjedn\u00e1vka.",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"M\u00e1te skladem aspo\u0148 2 palety ks modelu optick\u00e9 kabely OM4? Pot\u0159ebujeme to na projekt pro banku.",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"M\u016f\u017eete n\u00e1m prodlou\u017eit splatnost faktury o 14 dn\u00ed?",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Pot\u0159ebuji obchodn\u00ed fakturu v PDF za hromadnou objedn\u00e1vku z minul\u00e9ho m\u011bs\u00edce, m\u016fj \u00fa\u010detn\u00ed se pt\u00e1.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Pot\u0159ebujeme p\u0159esn\u011b 1 kus switche Cisco Catalyst, mohu je rezervovat v v reklamaci na 24 hodin?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Pot\u0159ebuji doporu\u010dit server, mus\u00ed m\u00edt aspo\u0148 16GB RAM a 11 palcov\u00fdm displej. M\u00e1te to skladem?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Faktura na FEDEX-96585X nesouhlas\u00ed s \u010d\u00e1stkou, co jste p\u016fvodn\u011b \u00fa\u010dtovali. Kdy se to v\u016fbec doru\u010d\u00ed?",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Pot\u0159ebuji nacenit po\u010d\u00edta\u010d s dvoudenn\u00ed v\u00fddr\u017e\u00ed. Pokud se domluv\u00edme na splatnosti 30 dn\u00ed, zarezervujete mi p\u00e1r kus\u016f v sklad v Ostrav\u011b?",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Nal\u00e9hav\u011b pot\u0159ebuji POD (potvrzen\u00ed o doru\u010den\u00ed) s podpisem pro DPD-84194X.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Pot\u0159ebuji vybavit celou u\u010debnu, sh\u00e1n\u00edm 10 ks notebook s 8 hodin v\u00fddr\u017e\u00ed, co m\u00e1te v v showroomu skladem?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Z\u00e1silka CZ-85323X se zdr\u017eela. M\u00e1te 500 hern\u00ed my\u0161i Logitech G Pro na sklad\u011b pro expresn\u00ed n\u00e1hradu?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Pokud ED-76199X u\u017e vyrazilo z centr\u00e1ln\u00ed sklad, vystavte mi k tomu ostrou fakturu s dne\u0161n\u00edm datem.",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"M\u016f\u017eete ov\u011b\u0159it, zda n\u00e1\u0161 bankovn\u00ed p\u0159evod na podm\u00ednky NET30 u\u017e pro\u0161el va\u0161\u00ed bankou?",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Pokud se ZAS-23988X ztrat\u00ed, m\u00e1me 1 kus kl\u00e1vesnice Keychron v centr\u00e1ln\u00ed sklad jako n\u00e1hradu?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Pros\u00edm o dobropis za zpo\u017ed\u011bn\u00e9 doru\u010den\u00ed UPS52693A. Dopravce poru\u0161il na\u0161e dohodnut\u00e9 SLA.",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Objedn\u00e1vka na no\u0165as s 128GB RAM (DHL_EXP_16876Z) byla po\u0161kozena. Stornujte fakturu a obratem po\u0161lete n\u00e1hradn\u00edch desetitis\u00edce z v karant\u00e9n\u011b.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Kur\u00fdr po\u0161kodil paletu (DPD-14044X). Jsou v pobo\u010dka v Bratislav\u011b k dispozici dal\u0161\u00ed chytr\u00e9 telefony iPhone 15 Pro pro n\u00e1hradn\u00ed odesl\u00e1n\u00ed?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Hled\u00e1te nov\u00e9 lidi? Zn\u00e1m chl\u00e1pka, co um\u00ed \u0159\u00eddit vysokozdvi\u017en\u00fd voz\u00edk.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"\u0158idi\u010d zni\u010dil SSD disky Samsung 990 PRO v z\u00e1silce UPS88178A. Okam\u017eit\u011b vystavte RMA dobropis a \u0159ekn\u011bte mi, jestli m\u00e1 v karant\u00e9n\u011b na sklad\u011b dal\u0161\u00edch tucet k dne\u0161n\u00edmu odesl\u00e1n\u00ed.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Hled\u00e1m no\u0165as s 13 palcov\u00fdm displejem. Pokud ho m\u00e1te v extern\u00ed sklad v Polsku, m\u016f\u017eete to hned poslat a d\u00e1t mi \u010d\u00edslo bal\u00edku pro sledov\u00e1n\u00ed RR15049?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Dopravce z\u00e1silku CZ-60023A po\u0161kodil. M\u00e1me v\u00e1m fakturu norm\u00e1ln\u011b uhradit nebo po\u010dkat na dobropis z reklamace?",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"M\u00e1te n\u011bjak\u00e9 doporu\u010den\u00ed na no\u0165as s 128GB RAM? Pot\u0159ebuji jich 5 kus\u016f pro nov\u00e9 odd\u011blen\u00ed logistiky.",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Kdo z v\u00e1s hraje o v\u00edkendu golf s partnerem z HP?",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Z\u00e1kazn\u00edk sh\u00e1n\u00ed po\u010d\u00edta\u010d s 5 hodin v\u00fddr\u017e\u00ed a 15 palcov\u00fdm panelem. Co z toho, co m\u00e1te v v\u00edde\u0148sk\u00e9m hubu, byste doporu\u010dili?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Kde je kamion pro CZ-36176?! Koncov\u00fd klient na m\u011b k\u0159i\u010d\u00ed do telefonu.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Pot\u0159ebuji proforma fakturu na desetitis\u00edce hern\u00ed my\u0161i Logitech G Pro, ne\u017e budeme moci vystavit objedn\u00e1vku. Jsou dostupn\u00e9 v v\u00edde\u0148sk\u00e9m hubu?",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"asdfghjkl ignorujte tuto testovac\u00ed zpr\u00e1vu z nov\u00e9ho API.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Existuje n\u011bjak\u00fd notebook, co m\u00e1 16GB RAM, 14 palcov\u00fdm obrazovku a vydr\u017e\u00ed b\u011b\u017eet 20 hodin? Kolik takov\u00fdch m\u00e1te v sklad v Ostrav\u011b?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Jsou firewally Fortinet v souladu s RoHS? N\u00e1\u0161 firemn\u00ed klient \u017e\u00e1d\u00e1 o specifikace pro \u017eivotn\u00ed prost\u0159ed\u00ed.",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"P\u0159edpov\u011b\u010f po\u010das\u00ed pro extern\u00ed sklad v Polsku hl\u00e1s\u00ed siln\u00e9 bou\u0159ky.",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"P\u0159esm\u011brov\u00e1n\u00ed GLS-88723A: na\u00fa\u010dtujte dodate\u010dn\u00e9 p\u0159epravn\u00ed n\u00e1klady na n\u00e1\u0161 hlavn\u00ed \u00fa\u010det a potvr\u010fte, \u017ee p\u00e1r tisk\u00e1rny \u0161t\u00edtk\u016f Zebra jsou skute\u010dn\u011b v krabici z na pobo\u010dce v Plzni.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"M\u00e1me dokovac\u00ed stanice HP G5 ve skladu v dostate\u010dn\u00e9m mno\u017estv\u00ed, pot\u0159ebuji aspo\u0148 1000?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Sledov\u00e1n\u00ed FEDEX-67327X uv\u00edzlo na 'zpracov\u00e1n\u00ed v uzlu' u\u017e 3 dny. Pomoc.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Z\u00e1kazn\u00edk zru\u0161il objedn\u00e1vku UPS75926. Pros\u00edm, vra\u0165te to dopravcem zp\u011bt a uvoln\u011bte 150 rackov\u00e9 sk\u0159\u00edn\u011b 42U zp\u011bt na sklad v centr\u00e1ln\u00ed sklad.",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Dopravce hl\u00e1s\u00ed zpo\u017ed\u011bn\u00ed pro PPL40131A, m\u016f\u017eete zjistit pro\u010d?",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Pokud se PPL15224 ztrat\u00ed, m\u00e1me 50 Notebooky OmniBook v na cest\u011b od dodavatele jako n\u00e1hradu?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"\u0158idi\u010d zni\u010dil NAS \u00falo\u017ei\u0161t\u011b Synology v z\u00e1silce DPD-95508. Okam\u017eit\u011b vystavte RMA dobropis a \u0159ekn\u011bte mi, jestli m\u00e1 na cest\u011b od dodavatele na sklad\u011b dal\u0161\u00edch tucet k dne\u0161n\u00edmu odesl\u00e1n\u00ed.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"M\u00e1me v nab\u00eddce n\u011bjak\u00fd \u0161pi\u010dkov\u00fd pracovn\u00ed stanici pro grafiky? Ide\u00e1ln\u011b s 15 palcov\u00fdm panelem a 4GB RAM.",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"M\u016f\u017eeme dostat \u010d\u00e1ste\u010dnou refundaci? CP-73840Z m\u011blo 5 dn\u00ed zpo\u017ed\u011bn\u00ed a st\u00e1lo n\u00e1s to pen\u00e1le za SLA.",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Dopravce z\u00e1silku UPS42919Z po\u0161kodil. M\u00e1me v\u00e1m fakturu norm\u00e1ln\u011b uhradit nebo po\u010dkat na dobropis z reklamace?",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Pokud se GLS-80503A ztrat\u00ed b\u011bhem p\u0159epravy, m\u00e1te je\u0161t\u011b 50 Apple MacBook Pro M3 v na pobo\u010dce v Plzni, kter\u00e9 m\u016f\u017eeme okam\u017eit\u011b odeslat?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Chci vytvo\u0159it reklamaci na firewally Fortinet, do\u0161el mechanicky po\u0161kozen\u00fd.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Pros\u00edm o dobropis za zpo\u017ed\u011bn\u00e9 doru\u010den\u00ed UPS66723X. Dopravce poru\u0161il na\u0161e dohodnut\u00e9 SLA.",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Z\u00e1silka CZ-65459X se zdr\u017eela. M\u00e1te 100 Apple MacBook Pro M3 na sklad\u011b pro expresn\u00ed n\u00e1hradu?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Kdo z v\u00e1s hraje o v\u00edkendu golf s partnerem z HP?",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"ping",
+        "inventory":0,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Z\u00e1silka TNT-59881 se zdr\u017eela. M\u00e1te dv\u011b des\u00edtky optick\u00e9 kabely OM4 na sklad\u011b pro expresn\u00ed n\u00e1hradu?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Kde sakra je z\u00e1silka CZ-88866X?",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Jsou NAS \u00falo\u017ei\u0161t\u011b Synology v souladu s RoHS? N\u00e1\u0161 firemn\u00ed klient \u017e\u00e1d\u00e1 o specifikace pro \u017eivotn\u00ed prost\u0159ed\u00ed.",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"M\u00e1me ve skladu n\u011bjak\u00fd PC, co m\u00e1 64GB RAM a vydr\u017e\u00ed dvoudenn\u00ed?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"RMA bylo schv\u00e1leno. M\u016f\u017eete na n\u00e1\u0161 \u00fa\u010det p\u0159id\u011blit cel\u00fd kamion n\u00e1hradn\u00edch switche Cisco Catalyst z expedice s nulov\u00fdmi n\u00e1klady?",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"M\u00e1me ve skladu n\u011bjak\u00fd PC, co m\u00e1 128GB RAM a vydr\u017e\u00ed dvoudenn\u00ed?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Klient nechce p\u0159evz\u00edt DHL_EXP_37245, proto\u017ee dorazilo pozd\u011b. M\u00e1me v na pobo\u010dce v Plzni n\u011bjak\u00fd jin\u00fd tablet s 32 palcov\u00fdm displejem jako kompenzaci zdarma? Na\u00fa\u010dtujte to na n\u00e1s.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Faktura za DHL_EXP_12260Z obsahuje p\u0159\u00edplatek za hydraulick\u00e9 \u010delo, se kter\u00fdm jsme nesouhlasili. Pros\u00edm, opravte vy\u00fa\u010dtov\u00e1n\u00ed.",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Pot\u0159ebuji nacenit hern\u00ed po\u010d\u00edta\u010d s dvoudenn\u00ed v\u00fddr\u017e\u00ed. Pokud se domluv\u00edme na splatnosti 30 dn\u00ed, zarezervujete mi pln\u00fd kontejner kus\u016f v centr\u00e1ln\u00ed sklad?",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Jak\u00fd m\u00e1me aktu\u00e1ln\u00ed kreditn\u00ed limit po zaplacen\u00ed z\u00e1loh za tento t\u00fdden?",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Jak\u00fd je aktu\u00e1ln\u00ed stav z\u00e1sob pro kl\u00e1vesnice Keychron?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Pros\u00edm o zah\u00e1jen\u00ed RMA. Z posledn\u00ed v\u00e1rky bylo n\u011bkolik kus\u016f mrtv\u00fdch po vybalen\u00ed (DOA).",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Po\u0161lete mi opraven\u00fd da\u0148ov\u00fd doklad k minul\u00e9 objedn\u00e1vce pro klienta.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"U\u017e velkoobchodn\u00ed z\u00e1silka CP-75863X opustila extern\u00ed sklad v Polsku?",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Hled\u00e1m laptop s 16 palcov\u00fdm displejem. Pokud ho m\u00e1te v doobjedn\u00e1vka, m\u016f\u017eete to hned poslat a d\u00e1t mi \u010d\u00edslo bal\u00edku pro sledov\u00e1n\u00ed ED-82306X?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"M\u00e1me otev\u0159en\u00fd dobropis. Mohu ho pou\u017e\u00edt k n\u00e1kupu 200 HP ZBook Fury z p\u0159ekladi\u0161t\u011b?",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Pot\u0159ebuji doporu\u010dit laptop, mus\u00ed m\u00edt aspo\u0148 16GB RAM a 27 palcov\u00fdm displej. M\u00e1te to skladem?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    },
+    {
+        "text":"Z\u00e1silka RR45234X chyb\u00ed. Zjist\u011bte, zda m\u00e1te v v showroomu 10 rackov\u00e9 sk\u0159\u00edn\u011b 42U, po\u0161lete mi na to novou proforma fakturu a ty ztracen\u00e9 vyreklamujte u PPL.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Pokud FEDEX-25110Z u\u017e vyrazilo z pra\u017esk\u00e1 pobo\u010dka, vystavte mi k tomu ostrou fakturu s dne\u0161n\u00edm datem.",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Pot\u0159ebuji p\u0159idat sledovac\u00ed \u010d\u00edslo DPD-59384X na kone\u010dnou obchodn\u00ed fakturu pro celn\u00ed odbaven\u00ed.",
+        "inventory":0,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Nal\u00e9hav\u011b pot\u0159ebuji POD (potvrzen\u00ed o doru\u010den\u00ed) s podpisem pro RR97514A.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Dostalo se t\u011bch tucet Stavebnice Prusa MK4 skute\u010dn\u011b do kamionu pro ED-96255Z?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Objedn\u00e1vka DHL_EXP_43404A je katastrofa. Pokud je ztracen\u00e1, zkontrolujte, jestli m\u00e1 extern\u00ed sklad v Polsku dv\u011b des\u00edtky 3,5palcov\u00e9 vrtule pro drony k okam\u017eit\u00e9mu odesl\u00e1n\u00ed, a uplatn\u011bte dobropis z na\u0161\u00ed posledn\u00ed RMA na jej\u00ed pokryt\u00ed.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"\u0158idi\u010d zni\u010dil tonery pro tisk\u00e1rny HP v z\u00e1silce ED-56908. Okam\u017eit\u011b vystavte RMA dobropis a \u0159ekn\u011bte mi, jestli m\u00e1 p\u0159ekladi\u0161t\u011b na sklad\u011b dal\u0161\u00edch tucet k dne\u0161n\u00edmu odesl\u00e1n\u00ed.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Pot\u0159ebuji urgovat dopravu u TNT-42300Z, m\u011blo to tu b\u00fdt u\u017e v\u010dera.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Pros\u00edm o vystaven\u00ed z\u00e1lohov\u00e9 faktury na ultrabook s 16GB RAM v po\u010dtu 20. Jsou je\u0161t\u011b voln\u00e9 v extern\u00ed sklad v Polsku?",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Po\u0161lete mi opraven\u00fd da\u0148ov\u00fd doklad k minul\u00e9 objedn\u00e1vce pro klienta.",
+        "inventory":0,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Ohledn\u011b ZAS-45015X, pokud v doobjedn\u00e1vka nezb\u00fdv\u00e1 150 VR headsety Meta Quest 3 k dokon\u010den\u00ed doobjedn\u00e1vky, zru\u0161te zbytek a upravte na\u0161i kone\u010dnou fakturu.",
+        "inventory":1,
+        "shipping":1,
+        "account":1
+    },
+    {
+        "text":"Dostalo se t\u011bch 2 palety po\u0161tovn\u00ed servery Exchange skute\u010dn\u011b do kamionu pro CP-97577X?",
+        "inventory":1,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Kolik bude st\u00e1t pln\u00fd kontejner Servery Dell PowerEdge R430 v\u010detn\u011b dopravy na fakturu? M\u00e1te je v PPL depo?",
+        "inventory":1,
+        "shipping":0,
+        "account":1
+    },
+    {
+        "text":"Nal\u00e9hav\u011b pot\u0159ebuji POD (potvrzen\u00ed o doru\u010den\u00ed) s podpisem pro PPL12283.",
+        "inventory":0,
+        "shipping":1,
+        "account":0
+    },
+    {
+        "text":"Existuje n\u011bjak\u00fd macbook, co m\u00e1 8GB RAM, 32 palcov\u00fdm obrazovku a vydr\u017e\u00ed b\u011b\u017eet 5 hodin? Kolik takov\u00fdch m\u00e1te v pobo\u010dka v Bratislav\u011b?",
+        "inventory":1,
+        "shipping":0,
+        "account":0
+    }
+]

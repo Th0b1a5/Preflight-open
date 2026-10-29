@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preflight | Context Engine</title>
+    <link rel="stylesheet" href="style.css?v=3">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-effects">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+    </div>
+
+    <header>
+        <div class="logo">
+            <span class="logo-icon">✈️</span>
+            <h1>Preflight <span class="highlight">Engine</span></h1>
+        </div>
+        <div class="header-controls" style="display: flex; align-items: center; gap: 16px;">
+            <div class="status-badge">
+                <div class="pulse" id="status-pulse"></div>
+                <span id="status-text">Checking System...</span>
+            </div>
+            <button id="settings-btn" title="Settings" class="icon-btn">⚙️</button>
+        </div>
+    </header>
+
+    <main class="dashboard">
+        <!-- Left Panel: Input -->
+        <section class="panel input-panel">
+            <h2>Simulate LLM Prompt</h2>
+            <p class="subtitle">See how Preflight gathers context before hitting the LLM.</p>
+            
+            <form id="preflight-form">
+                <textarea id="prompt-input" placeholder="e.g. Do we have any RTX 5090s in stock? Also check my tracking ID 1Z9999W99999999999." required></textarea>
+                <div class="controls">
+                    <label>
+                        Product Limit:
+                        <input type="number" id="limit-input" value="3" min="1" max="10">
+                    </label>
+                    <button type="submit" id="submit-btn">Execute Preflight</button>
+                </div>
+            </form>
+
+            <div class="metrics">
+                <div class="metric-card">
+                    <h3>LLM Tokens Saved</h3>
+                    <div class="metric-value" id="tokens-saved">~0</div>
+                </div>
+                <div class="metric-card">
+                    <h3>Time-To-Context</h3>
+                    <div class="metric-value" id="total-time">0ms</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Right Panel: Pipeline Visualization -->
+        <section class="panel pipeline-panel">
+            <h2>Parallel Pipeline</h2>
+            
+            <!-- Intent Classification -->
+            <div class="pipeline-stage" id="stage-intent">
+                <div class="stage-header">
+                    <h3>🧠 Intent Classification (mDeBERTa-v3)</h3>
+                    <span class="stage-status" id="status-intent">Awaiting...</span>
+                </div>
+                <div class="intent-bars">
+                    <div class="intent-bar">
+                        <span>DB Search</span>
+                        <div class="bar-bg"><div class="bar-fill" id="bar-db" style="width: 0%;"></div></div>
+                        <span class="score" id="score-db">0.00</span>
+                    </div>
+                    <div class="intent-bar">
+                        <span>Email Search</span>
+                        <div class="bar-bg"><div class="bar-fill" id="bar-email" style="width: 0%;"></div></div>
+                        <span class="score" id="score-email">0.00</span>
+                    </div>
+                    <div class="intent-bar">
+                        <span>EAN / Code Lookup</span>
+                        <div class="bar-bg"><div class="bar-fill" id="bar-code" style="width: 0%;"></div></div>
+                        <span class="score" id="score-code">0.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Preloaded Context Output -->
+            <div class="pipeline-stage context-stage" id="stage-context">
+                <div class="stage-header">
+                    <h3>📦 Augmented Context Payload</h3>
+                    <span class="stage-status" id="status-context">Ready to inject</span>
+                </div>
+                <div class="context-container" id="context-output">
+                    <div class="placeholder-text" id="placeholder-text">
+                        // The preloaded context will appear here, formatted for the higher-ups.
+                        // This data is appended to the prompt BEFORE hitting Gemma4 26b.
+                    </div>
+                    <div id="results-area"></div>
+                    <details style="margin-top: 16px;">
+                        <summary style="cursor: pointer; color: var(--text-dim); font-size: 13px;">View Raw JSON (For the Devs)</summary>
+                        <div class="json-viewer" id="json-output"></div>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Settings Modal -->
+    <div id="settings-modal" class="modal-overlay" style="display: none;">
+        <div class="modal-content">
+            <h2>⚙️ Configuration</h2>
+            <div class="modal-body">
+                <label for="endpoint-url" style="margin-bottom: 8px;">FastAPI Endpoint URL:</label>
+                <input type="text" id="endpoint-url" value="http://127.0.0.1:7997" placeholder="http://127.0.0.1:7997">
+            </div>
+            <div class="modal-footer">
+                <button id="save-settings-btn">Save</button>
+                <button id="close-settings-btn" class="secondary-btn">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js?v=5"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+    "python-envs.defaultEnvManager": "ms-python.python:venv",
+    "python.analysis.exclude": [
+        "**/storage/**",
+        "**/.venv/**"
+    ],
+    "files.watcherExclude": {
+        "**/storage/**": true,
+        "**/.venv/**": true
+    }
+}

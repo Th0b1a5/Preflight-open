@@ -1,0 +1,37 @@
+[
+    {
+        "name": "Asus Zenbook",
+        "description": "Sleek and lightweight AI-powered laptop with a stunning OLED display and exceptional battery life.",
+        "stock": 14
+    },
+    {
+        "name": "HP OmniBook",
+        "description": "Premium business laptop with high-performance processors and advanced security features.",
+        "stock": 7
+    },
+    {
+        "name": "MacBook Air M3",
+        "description": "Ultra-thin Apple laptop with the powerful M3 chip, silent fanless design, and brilliant Liquid Retina display.",
+        "stock": 22
+    },
+    {
+        "name": "Dell XPS 13",
+        "description": "Compact premium laptop with a virtually borderless InfinityEdge display and high-quality aluminum chassis.",
+        "stock": 5
+    },
+    {
+        "name": "Lenovo ThinkPad X1 Carbon",
+        "description": "Ultralight business powerhouse with legendary spill-resistant keyboard and durable carbon-fiber build.",
+        "stock": 12
+    },
+    {
+        "name": "Microsoft Surface Laptop 7",
+        "description": "Sleek touchscreen laptop featuring Copilot+ AI integration, fast performance, and all-day battery life.",
+        "stock": 9
+    },
+    {
+        "name": "Acer Swift Go 14",
+        "description": "Budget-friendly laptop offering a vibrant OLED screen and solid everyday performance.",
+        "stock": 18
+    }
+]

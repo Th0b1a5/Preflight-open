@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  preflight:
+    build: .
+    container_name: preflight-api
+    ports:
+      - "${PREFLIGHT_PORT}:${PREFLIGHT_PORT}"
+    env_file:
+      - .env
+    healthcheck:
+      # Pings the health endpoint using Python's built-in urllib
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:${PREFLIGHT_PORT}/health')"]
+      interval: 10s        # How often to check
+      timeout: 10s         # How long to wait for a response before failing
+      retries: 3           # How many consecutive failures before marking it "unhealthy"
+      start_period: 150s
+    volumes:
+      - ~/.cache/huggingface:/root/.cache/huggingface
+  # docker compose up --build
