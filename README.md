@@ -58,6 +58,8 @@ In FP16 mode takes roughly 3.5Gb of RAM/VRAM.
 # Notes
 If you want to run on the GPU you can copy the compose gpu version into the normal docker compose, and vice versa if on the CPU.
 
+Nearly all the code was written by hand by me, tests, nuextract tests, unfinished intent classifier, and unused scripts were LLM generated. Core is hand made.
+
 Added a little vibecoded interface for testing 
 UI with: python3 -m http.server 8080 
 
@@ -73,5 +75,4 @@ Sorted by Most important -> Least important
 - [x] Implement GPU support
 - [x] Add grafana
 - [x] NEED to only load gliner once, currently loads in mail
-- [ ] Re enable email (turned of on purpose, can be reenabled by uncommenting methods in main.py)
 - [x] Tracking id is kinda broken with returning False results, wont return false even if no IDs are found

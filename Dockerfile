@@ -10,6 +10,6 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 COPY . .
 # Usualy, unless you change it in in .env
-EXPOSE 7997 
+EXPOSE 8010 
 
 CMD ["sh", "-c", "uvicorn main:app --host 0.0.0.0 --port ${PREFLIGHT_PORT:-8010}"]

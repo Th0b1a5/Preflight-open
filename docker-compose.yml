@@ -3,11 +3,14 @@ version: '3.8'
 services:
   preflight:
     build: .
-    container_name: preflight-api
+    container_name: preflight-api-open
     ports:
       - "${PREFLIGHT_PORT}:${PREFLIGHT_PORT}"
     env_file:
       - .env
+    dns:
+      - 8.8.8.8
+      - 1.1.1.1
     healthcheck:
       # Pings the health endpoint using Python's built-in urllib
       test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:${PREFLIGHT_PORT}/health')"]

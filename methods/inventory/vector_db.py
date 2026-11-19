@@ -11,16 +11,22 @@ log = get_logger(__name__)
 
 from price_parser import parse_price
 import json
+import math
 import time
+import threading
 import warnings
 import re
+from collections.abc import Mapping
+import numpy as np
 
 from dotenv import load_dotenv
 import os
-import torch
 load_dotenv()
 device = os.getenv("ML_RUNTIME_DEVICE", "cpu")
-use_fp16 = os.getenv("RUN_ML_FP16") == "True"
+use_bf16 = os.getenv("RUN_ML_FP16") == "True"
+
+DENSE_EMBEDDING_SIZE = 1024
+embedding_model_lock = threading.Lock()
 
 qdrant_ip = os.getenv("QDRANT_LISTENER")
 qdrant_port = os.getenv("QDRANT_PORT")
@@ -35,26 +41,32 @@ os.environ["HF_HUB_DISABLE_SYMLINKS_WARNING"] = "1"
 
 try:
     log.info("Loading BGE-m3")
-    embedding_model = BGEM3FlagModel('BAAI/bge-m3', use_fp16=use_fp16, device=device)
-    if use_fp16:
-        # Hack 1: Upgrade the internal math to bfloat16 to prevent NaNs
-        embedding_model.model = embedding_model.model.bfloat16()
-        
-        # Hack 2: NumPy doesn't support bfloat16. We intercept the final output and downgrade it 
-        # back to float16 right before NumPy touches it!
-        def bfloat_to_float16_hook(module, input, output):
-            if isinstance(output, dict):
-                return {k: (v.half() if getattr(v, "dtype", None) == torch.bfloat16 else v) for k, v in output.items()}
-            elif getattr(output, "dtype", None) == torch.bfloat16:
-                return output.half()
-            return output
-            
-        embedding_model.model.register_forward_hook(bfloat_to_float16_hook)
-        
-    log.info(f"Loaded BGE-m3 in {use_fp16} (use bfloat16) mode")
-except:
-    log.error(f"Unable to load BGE-m3 in {use_fp16} (use bfloat16)! Exiting!")
-    exit()
+    # FlagEmbedding 1.4.0 natively loads BF16 weights and safely upcasts BF16
+    # tensors to FP32 immediately before converting them to NumPy.
+    embedding_model = BGEM3FlagModel(
+        'BAAI/bge-m3',
+        use_fp16=False,
+        use_bf16=use_bf16,
+        devices=device,
+    )
+    model_dtype = next(embedding_model.model.parameters()).dtype
+    log.info(
+        "Loaded BGE-m3: device=%s requested_bf16=%s model_dtype=%s",
+        device,
+        use_bf16,
+        model_dtype,
+    )
+except Exception as e:
+    log.error(
+        "Unable to load BGE-m3: error_type=%s requested_bf16=%s device=%s",
+        type(e).__name__,
+        use_bf16,
+        device,
+    )
+    raise
+
+def get_dtype(value):
+    return str(getattr(value, "dtype", type(value).__name__))
 
 def get_qdrant_client():
     # Qdrant likes to kill the connection when unused so we spawn a new one for each request to avoid crashes
@@ -62,11 +74,32 @@ def get_qdrant_client():
     return QdrantClient(url=f"http://{qdrant_ip}:6333", api_key=qdrant_key)
 
 def get_dense_sparse(text):
+    vector_dense = None
+    vector_sparse = None
     try:
-        output = embedding_model.encode(text, return_dense=True, return_sparse=True)
-        vector_dense = output['dense_vecs']
-        vector_sparse = output['lexical_weights']
-    except:
+        with embedding_model_lock:
+            output = embedding_model.encode(
+                text,
+                return_dense=True,
+                return_sparse=True,
+            )
+        if isinstance(output, Mapping):
+            vector_dense = output.get('dense_vecs')
+            vector_sparse = output.get('lexical_weights')
+
+        # VALIDATE OUTPUT
+        if vector_dense is None or not np.all(np.isfinite(vector_dense)):
+            raise ValueError("Dense embedding contains NaN or Inf")
+        
+    except Exception as e:
+        log.error(
+            "BGE-m3 encode rejected: error_type=%s error=%s "
+            "dense_dtype=%s sparse_dtype=%s",
+            type(e).__name__,
+            e,
+            get_dtype(vector_dense) if vector_dense is not None else "unavailable",
+            get_dtype(vector_sparse) if vector_sparse is not None else "unavailable",
+        )
         return False, None, None
     return True, vector_dense, vector_sparse
 
@@ -192,6 +225,10 @@ def get_inventory_by_text(text, limit=3):
             # 0 - Vectorize
             res, dense, raw_sparse = vectorize_process.result()
             success.append(res)
+
+            if not res:
+                log.error("Inventory search stopped: embedding generation failed")
+                return False, None
             
             # 1 - Get category from vectorized prompt
             category_process = executor.submit(get_category, dense, qdrant, limit=5)
@@ -283,7 +320,7 @@ def get_inventory_by_text(text, limit=3):
     
     result = []
     for point in response.points:
-        # Only grab the specific keys, ignoring the rest of the payload junk
+        # Only grab the specific keys, ignoring the rest of the payload bs
         filtered_payload = {
             "name": point.payload.get("name"),
             "category": point.payload.get("category"),
