@@ -2,8 +2,11 @@ version: '3.8'
 
 services:
   preflight:
-    build: .
-    container_name: preflight-api-open
+    build:
+      context: .
+      args:
+        REQ_FILE: requirementsCUDA.txt
+    container_name: preflight-api-open-cuda
     ports:
       - "${PREFLIGHT_PORT}:${PREFLIGHT_PORT}"
     env_file:
@@ -17,7 +20,7 @@ services:
       interval: 10s        # How often to check
       timeout: 10s         # How long to wait for a response before failing
       retries: 3           # How many consecutive failures before marking it "unhealthy"
-      start_period: 20s 
+      start_period: 150s
     volumes:
       - ~/.cache/huggingface:/root/.cache/huggingface
     deploy:
@@ -27,4 +30,4 @@ services:
             - driver: nvidia
               count: 1
               capabilities: [gpu]
-  # docker compose up --build
+  # docker compose -f docker-compose-cuda.yml up --build

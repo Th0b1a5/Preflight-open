@@ -55,9 +55,31 @@ Im aware that the speed is mainly affected my memory bandwidth but this is all i
 Im also aware that the speed relies heavily on the qdrant server latency, all of the tests (except the xeon) had qdrant either on LAN or directly on device.
 In FP16 mode takes roughly 3.5Gb of RAM/VRAM.
 
-# Notes
-If you want to run on the GPU you can copy the compose gpu version into the normal docker compose, and vice versa if on the CPU.
+# Usage
 
+Run the default docker compose file for CPU inference
+
+```
+docker compose up
+```
+For other GPU vendors (like AMD or Intel) use specific docker compose commands
+
+**Nvidia:**
+```
+docker compose -f docker-compose-cuda.yml up
+```
+
+**AMD:**
+```
+docker compose -f docker-compose-rocm.yml up
+```
+
+**Intel:**
+```
+docker compose -f docker-compose-xpu.yml up
+```
+
+# Notes
 Nearly all the code was written by hand by me, tests, nuextract tests, unfinished intent classifier, and unused scripts were LLM generated. Core is hand made.
 
 Added a little vibecoded interface for testing 
